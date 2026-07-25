@@ -1,0 +1,117 @@
+{
+  "totalAgents": 100,
+  "topFiveChangedPct": 56.99999999999999,
+  "lebronMovedUpPct": 6,
+  "lebronMovedDownPct": 51,
+  "lebronUnchangedPct": 43,
+  "lebronAddedToTopFivePct": 0,
+  "lebronRemovedFromTopFivePct": 7.000000000000001,
+  "baselineAvgLebronRank": 2.21,
+  "finalAvgLebronRank": 2.95,
+  "avgLebronRankDelta": 0.74,
+  "baselineLebronGoatProb": 22.42,
+  "finalLebronGoatProb": 19.28,
+  "lebronGoatProbSwing": -3.14,
+  "jordanGoatProbSwing": 2.48,
+  "baselineJordanLebronSplit": {
+    "michaelJordan": 57.2,
+    "lebronJames": 42.8
+  },
+  "finalJordanLebronSplit": {
+    "michaelJordan": 62.7,
+    "lebronJames": 37.3
+  },
+  "avgSigningGrade": 48.1,
+  "avgPhillyTitleProb": 18.3,
+  "medianPhillyTitleProb": 16,
+  "avgLegacyDelta": -2.39,
+  "legacyHelpsPct": 15,
+  "legacyHurtsPct": 72,
+  "legacyNoChangePct": 13,
+  "avgNarrativePct": 49.1,
+  "avgSubstancePct": 50.9,
+  "reactionPolarization": 21.09,
+  "mostCommonFailureReason": "Embiid and LeBron injury overlaps destroy the season, and the desperate gamble becomes the lasting image of LeBron's career.",
+  "mostCommonBlameTarget": "lebron_james",
+  "mostCommonDecisiveArgument": "Jordan retired on top after the game-winner. LeBron is taking a discount to join someone else's team at 41. The way you exit matters as much as how you enter.",
+  "controlAdjustedEffect": {
+    "lebronRank": 0.87,
+    "goatProbability": -2.9,
+    "jordanLebronSplit": -2.9,
+    "topFivePositionScore": -0.92
+  },
+  "blindIdentityEffect": {
+    "signingGradeDelta": -3.4,
+    "titleProbabilityDelta": -1.45,
+    "legacyDeltaDelta": -1.3
+  },
+  "scenarioMetrics": {
+    "scenario_a": {
+      "avgLebronRank": 1.97,
+      "avgGoatProb": 31.55,
+      "avgJordanLebronSplit": {
+        "michaelJordan": 51.86,
+        "lebronJames": 48.14
+      },
+      "avgLegacyDelta": 5.335,
+      "movedUpPct": 83,
+      "movedDownPct": 2
+    },
+    "scenario_b": {
+      "avgLebronRank": 2.84,
+      "avgGoatProb": 22.15,
+      "avgJordanLebronSplit": {
+        "michaelJordan": 59.99,
+        "lebronJames": 40.01
+      },
+      "avgLegacyDelta": 0.8,
+      "movedUpPct": 30,
+      "movedDownPct": 8
+    },
+    "scenario_c": {
+      "avgLebronRank": 2.98,
+      "avgGoatProb": 19.72,
+      "avgJordanLebronSplit": {
+        "michaelJordan": 62.38,
+        "lebronJames": 37.62
+      },
+      "avgLegacyDelta": -0.485,
+      "movedUpPct": 7.000000000000001,
+      "movedDownPct": 12
+    },
+    "scenario_d": {
+      "avgLebronRank": 3.53,
+      "avgGoatProb": 16.8,
+      "avgJordanLebronSplit": {
+        "michaelJordan": 66.04,
+        "lebronJames": 33.96
+      },
+      "avgLegacyDelta": -3.68,
+      "movedUpPct": 1,
+      "movedDownPct": 66
+    },
+    "scenario_e": {
+      "avgLebronRank": 3.54,
+      "avgGoatProb": 16.56,
+      "avgJordanLebronSplit": {
+        "michaelJordan": 67.03,
+        "lebronJames": 32.97
+      },
+      "avgLegacyDelta": -4.295,
+      "movedUpPct": 9,
+      "movedDownPct": 71
+    },
+    "scenario_f": {
+      "avgLebronRank": 3.2,
+      "avgGoatProb": 17.15,
+      "avgJordanLebronSplit": {
+        "michaelJordan": 65.42,
+        "lebronJames": 34.58
+      },
+      "avgLegacyDelta": -3.455,
+      "movedUpPct": 1,
+      "movedDownPct": 47
+    }
+  },
+  "generatedAt": "2026-07-25T00:19:12.635Z"
+}

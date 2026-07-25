@@ -1,0 +1,30 @@
+{
+  "experiment": {
+    "title": "LEGACY//SHIFT",
+    "subtitle": "100 simulated basketball minds. One headline. A measurable rewrite of history.",
+    "baselineDate": "2026-07-23",
+    "eventDate": "2026-07-24",
+    "totalAgents": 100,
+    "namedNewsAgents": 60,
+    "blindedAgents": 20,
+    "controlAgents": 20,
+    "scenarios": 6,
+    "phases": [
+      "Baseline (pre-announcement)",
+      "Intermediate (group-specific)",
+      "Final (universal reveal)",
+      "Scenarios"
+    ]
+  },
+  "disclaimers": {
+    "simulation": "This is an interactive simulation and creative experiment, not a scientific survey of basketball fans or a claim about the private opinions of named individuals.",
+    "publicFigures": "Public-figure nodes are AI-generated perspective simulations based on broad, publicly associated basketball viewpoints. They are not quotes, endorsements, or authentic statements from the people named.",
+    "limitations": [
+      "LLM agents are not representative polling samples",
+      "The experiment measures model-mediated narrative behavior rather than objective public opinion",
+      "Repeated model calls can drift",
+      "This does not predict what real people would say"
+    ]
+  },
+  "generatedAt": "2026-07-25T00:19:12.641Z"
+}

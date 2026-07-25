@@ -1,0 +1,1824 @@
+[
+  {
+    "personaId": 11,
+    "baseline": {
+      "personaId": 11,
+      "topFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six Finals MVPs and the defining cultural athlete of the twentieth century" },
+        { "rank": 2, "player": "LeBron James", "reason": "Longevity king, all-time scorer, four titles across three franchises" },
+        { "rank": 3, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, skyhook, longest sustained dominance before LeBron" },
+        { "rank": 4, "player": "Bill Russell", "reason": "Eleven championships, defensive anchor, ultimate winner" },
+        { "rank": 5, "player": "Magic Johnson", "reason": "Five titles, reinvented point guard position, Showtime" }
+      ],
+      "lebronAllTimeRank": 2,
+      "lebronCareerScore": 90,
+      "goatProbabilities": {
+        "michaelJordan": 36,
+        "lebronJames": 24,
+        "kareemAbdulJabbar": 12,
+        "billRussell": 6,
+        "wiltChamberlain": 4,
+        "magicJohnson": 5,
+        "larryBird": 3,
+        "kobeBryant": 3,
+        "timDuncan": 2,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 2
+      },
+      "strongestCaseFor": "LeBron's body of work across 22 seasons, the scoring record, and four titles with three franchises is the most complete resume in history.",
+      "strongestCaseAgainst": "Jordan's perfect Finals record and peak dominance in a single stretch remain the gold standard of basketball excellence.",
+      "mostImportantEvidence": "The totality of LeBron's career production versus Jordan's peak-era postseason dominance is the central tension.",
+      "criteriaWeights": {
+        "peakAbility": 15,
+        "longevity": 18,
+        "championships": 18,
+        "individualAccolades": 10,
+        "statisticalProduction": 12,
+        "twoWayImpact": 10,
+        "culturalStrategicInfluence": 10,
+        "eraAdjustment": 7
+      },
+      "lebronStance": "favorable",
+      "confidence": 78,
+      "baselineComment": "Having covered LeBron for two decades, his sustained excellence is unmatched. Jordan's peak is the counterargument, but the body of work favors LeBron at two."
+    },
+    "intermediate": {
+      "personaId": 11,
+      "emotionalReaction": "I've seen LeBron make bold moves before, but this one at 41 for the minimum carries risk I haven't seen him accept.",
+      "analyticalReaction": "I've covered LeBron long enough to see the risk here. At 41, joining a team with Embiid, Maxey, and Brown for $8 million signals he knows he can't carry a franchise. That's a first. The basketball fit could work -- LeBron's IQ in a lineup with shooters and Embiid's gravity creates real advantages. But the durability math at 41 is brutal. LeBron has managed his body brilliantly, but joining an injury-prone core multiplies the catastrophic failure scenarios. This move tells me LeBron is prioritizing one more ring over legacy positioning, and that trade-off may cost him.",
+      "topFiveChanged": true,
+      "updatedTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six-for-six, retired on top, never conceded alpha status" },
+        { "rank": 2, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, sustained excellence, aged with dominance intact" },
+        { "rank": 3, "player": "LeBron James", "reason": "All-time scorer and four titles, but this move signals the end of his alpha era" },
+        { "rank": 4, "player": "Bill Russell", "reason": "Eleven championships, ultimate team-sport winner" },
+        { "rank": 5, "player": "Magic Johnson", "reason": "Five titles, point guard revolution, Showtime legacy" }
+      ],
+      "updatedGoatProbabilities": {
+        "michaelJordan": 40,
+        "lebronJames": 20,
+        "kareemAbdulJabbar": 13,
+        "billRussell": 6,
+        "wiltChamberlain": 4,
+        "magicJohnson": 5,
+        "larryBird": 3,
+        "kobeBryant": 3,
+        "timDuncan": 2,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "updatedLebronRank": 3,
+      "signingGrade": 58,
+      "phillyTitleProbability": 19,
+      "legacyVerdict": "hurts",
+      "legacyDelta": -2,
+      "changeRationale": "The act of accepting a minimum deal at 41 to join a contender concedes ground LeBron spent two decades building. The move itself damages legacy before outcomes are known.",
+      "biggestReasonSuccess": "Embiid stays healthy for 70+ games, LeBron orchestrates a championship offense, and a fifth ring redefines the longevity argument permanently.",
+      "biggestReasonFailure": "Embiid misses 25+ games, LeBron's body deteriorates visibly at 41, and the desperate gamble becomes the final image of his career."
+    },
+    "final": {
+      "personaId": 11,
+      "initialReaction": "I've covered LeBron for twenty years and this is the first move that genuinely concerns me about his legacy positioning.",
+      "consideredReaction": "After two decades on the LeBron beat, I know how he thinks. Every move has been calculated. But this one feels different. At 41, taking a minimum deal to join Embiid's team in Philadelphia, LeBron is admitting something he's never admitted before: he needs help to the point where he'll accept a supporting role. Jordan never did that. Kareem never did that. The basketball can work -- LeBron's IQ with Philly's talent creates real upside. But the risk-reward is asymmetric in a way I've never seen from him. If it fails, and the health odds say it might, this becomes the defining image. Not the scoring record. Not the four rings. The 41-year-old taking a discount to chase one more.",
+      "reactionClass": "mixed_negative",
+      "finalTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six-for-six, retired on top, never needed to chase a ring at a discount" },
+        { "rank": 2, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, longevity with dignity, aged as a dominant force" },
+        { "rank": 3, "player": "LeBron James", "reason": "All-time scorer, four titles, but the Philly move costs him the two spot" },
+        { "rank": 4, "player": "Bill Russell", "reason": "Eleven championships, the ultimate winner in team sports" },
+        { "rank": 5, "player": "Magic Johnson", "reason": "Five titles, Showtime, reinvented the position" }
+      ],
+      "finalGoatProbabilities": {
+        "michaelJordan": 40,
+        "lebronJames": 20,
+        "kareemAbdulJabbar": 13,
+        "billRussell": 6,
+        "wiltChamberlain": 4,
+        "magicJohnson": 5,
+        "larryBird": 3,
+        "kobeBryant": 3,
+        "timDuncan": 2,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "finalLebronRank": 3,
+      "finalCareerScore": 86,
+      "topFiveChanged": true,
+      "lebronMovement": "down",
+      "rankChangeExplanation": "LeBron drops from two to three. The signing itself concedes alpha status, and Kareem's model of aging with sustained dominance now edges LeBron. Only a Finals MVP performance at 41 reverses this.",
+      "jordanLebronSplit": { "michaelJordan": 67, "lebronJames": 33 },
+      "decisiveArgument": "Jordan retired after the game-winner in the Finals. LeBron is accepting a minimum contract to join someone else's team at 41. How you exit matters.",
+      "phillyOutcomeThatChangesAnswer": "LeBron wins Finals MVP at 41 while being clearly the best player on the floor. Nothing less reverses the ranking change.",
+      "signingGrade": 58,
+      "phillyTitleProbability": 18,
+      "fitScores": {
+        "offensiveFit": 74,
+        "defensiveFit": 32,
+        "leadershipValue": 82,
+        "durabilityConfidence": 28,
+        "chemistryConfidence": 52
+      },
+      "biggestReasonWork": "LeBron's basketball IQ paired with Embiid's interior dominance and Maxey's speed creates a playoff offense that overwhelms the East.",
+      "biggestReasonFail": "Embiid and LeBron health overlaps destroy the season, and the minimum-deal gamble becomes the lasting image of LeBron's career.",
+      "blameTarget": "injuries",
+      "legacyVerdict": "hurts",
+      "legacyDelta": -2,
+      "substanceNarrativeSplit": { "basketballSubstance": 55, "narrativeEmotional": 45 },
+      "movePerception": "ring_chasing",
+      "movePerceptionExplanation": "Taking $8 million at 41 to join a stacked roster is ring-chasing dressed in competitive language. Having covered him for twenty years, I know the difference.",
+      "confidence": 74
+    },
+    "scenarios": [
+      {
+        "personaId": 11, "scenarioId": "scenario_a",
+        "projectedLebronRank": 1,
+        "lebronGoatProbability": 46,
+        "jordanLebronSplit": { "michaelJordan": 49, "lebronJames": 51 },
+        "legacyDelta": 9,
+        "movement": "up",
+        "explanation": "Finals MVP at 41 would be the greatest individual championship achievement ever. LeBron jumps to one and the Philly gamble becomes genius."
+      },
+      {
+        "personaId": 11, "scenarioId": "scenario_b",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 25,
+        "jordanLebronSplit": { "michaelJordan": 60, "lebronJames": 40 },
+        "legacyDelta": 3,
+        "movement": "up",
+        "explanation": "A fifth ring with Embiid as FMVP moves LeBron back to two but confirms he was the supporting piece. Jordan was never that."
+      },
+      {
+        "personaId": 11, "scenarioId": "scenario_c",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 18,
+        "jordanLebronSplit": { "michaelJordan": 66, "lebronJames": 34 },
+        "legacyDelta": 0,
+        "movement": "unchanged",
+        "explanation": "Ring with Maxey or Brown as FMVP makes LeBron a passenger. Stays at three. The ring counts but does not move the needle."
+      },
+      {
+        "personaId": 11, "scenarioId": "scenario_d",
+        "projectedLebronRank": 4,
+        "lebronGoatProbability": 14,
+        "jordanLebronSplit": { "michaelJordan": 72, "lebronJames": 28 },
+        "legacyDelta": -5,
+        "movement": "down",
+        "explanation": "Another Finals loss at 41 on a stacked roster. The 4-7 Finals record next to Jordan's 6-0 becomes devastating."
+      },
+      {
+        "personaId": 11, "scenarioId": "scenario_e",
+        "projectedLebronRank": 4,
+        "lebronGoatProbability": 12,
+        "jordanLebronSplit": { "michaelJordan": 75, "lebronJames": 25 },
+        "legacyDelta": -7,
+        "movement": "down",
+        "explanation": "Early playoff exit after joining a superteam at 41 is catastrophic. It confirms the gamble was a mistake and the legacy damage is permanent."
+      },
+      {
+        "personaId": 11, "scenarioId": "scenario_f",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 17,
+        "jordanLebronSplit": { "michaelJordan": 68, "lebronJames": 32 },
+        "legacyDelta": -3,
+        "movement": "unchanged",
+        "explanation": "Injuries derail the season. The risk was always there. A wasted final chapter with an injury-prone team hurts but stays at three."
+      }
+    ]
+  },
+  {
+    "personaId": 12,
+    "baseline": {
+      "personaId": 12,
+      "topFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Peak-era dominance, six titles, defensive excellence, and statistical per-game supremacy" },
+        { "rank": 2, "player": "LeBron James", "reason": "Unmatched combination of creation, scoring, and longevity across the analytics era" },
+        { "rank": 3, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, all-time scorer before LeBron, sustained two-way excellence" },
+        { "rank": 4, "player": "Bill Russell", "reason": "Era-adjusted dominance, eleven titles, defensive revolution" },
+        { "rank": 5, "player": "Wilt Chamberlain", "reason": "Statistical absurdity across every dimension, most physically dominant player ever" }
+      ],
+      "lebronAllTimeRank": 2,
+      "lebronCareerScore": 92,
+      "goatProbabilities": {
+        "michaelJordan": 34,
+        "lebronJames": 26,
+        "kareemAbdulJabbar": 12,
+        "billRussell": 6,
+        "wiltChamberlain": 5,
+        "magicJohnson": 4,
+        "larryBird": 3,
+        "kobeBryant": 3,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "strongestCaseFor": "LeBron's advanced statistical profile across 22 seasons -- BPM, VORP, win shares -- dwarfs every other player in cumulative impact.",
+      "strongestCaseAgainst": "Jordan's per-game playoff dominance and six-for-six Finals record represent a peak that LeBron's cumulative case cannot match.",
+      "mostImportantEvidence": "The tension between cumulative value-over-replacement metrics favoring LeBron and peak per-possession metrics favoring Jordan.",
+      "criteriaWeights": {
+        "peakAbility": 20,
+        "longevity": 15,
+        "championships": 15,
+        "individualAccolades": 8,
+        "statisticalProduction": 18,
+        "twoWayImpact": 12,
+        "culturalStrategicInfluence": 5,
+        "eraAdjustment": 7
+      },
+      "lebronStance": "favorable",
+      "confidence": 80,
+      "baselineComment": "The data supports LeBron at two with a real case for one. Jordan's peak metrics are the counterargument, but cumulative impact matters more than most acknowledge."
+    },
+    "intermediate": {
+      "personaId": 12,
+      "emotionalReaction": "The spacing math doesn't work with a 41-year-old who shot 29% from three last year joining an already crowded half-court offense.",
+      "analyticalReaction": "The spacing math doesn't work with a 41-year-old. LeBron's three-point percentage has declined three consecutive years. Embiid needs post space. Maxey needs driving lanes. Brown needs catch-and-shoot looks. LeBron at 41 clogs the half-court unless he's spacing as a shooter -- and he can't. The defensive liability compounds this: LeBron's defensive real plus-minus has been negative for two years running. Philadelphia is adding a player who hurts their spacing, weakens their defense, and needs the ball to be effective at an age where his on-ball creation is declining measurably. The only analytical argument for this is transition playmaking and raw IQ. That is not enough at 41.",
+      "topFiveChanged": true,
+      "updatedTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Peak statistical dominance, six Finals MVPs, elite on both ends" },
+        { "rank": 2, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, sustained two-way production, longevity without desperation" },
+        { "rank": 3, "player": "LeBron James", "reason": "Cumulative production still elite but this move signals the analytical decline phase" },
+        { "rank": 4, "player": "Bill Russell", "reason": "Eleven titles, era-adjusted defensive dominance" },
+        { "rank": 5, "player": "Wilt Chamberlain", "reason": "Statistical absurdity, most dominant physical specimen in league history" }
+      ],
+      "updatedGoatProbabilities": {
+        "michaelJordan": 40,
+        "lebronJames": 20,
+        "kareemAbdulJabbar": 13,
+        "billRussell": 6,
+        "wiltChamberlain": 5,
+        "magicJohnson": 4,
+        "larryBird": 3,
+        "kobeBryant": 3,
+        "timDuncan": 2,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "updatedLebronRank": 3,
+      "signingGrade": 48,
+      "phillyTitleProbability": 15,
+      "legacyVerdict": "hurts",
+      "legacyDelta": -3,
+      "changeRationale": "The analytical case for LeBron was always cumulative impact. But joining a contender at 41 for a minimum deal signals the phase where cumulative stats become hollow volume. The per-minute metrics no longer support GOAT proximity.",
+      "biggestReasonSuccess": "LeBron's transition playmaking and IQ create a playoff offense that schemes cannot account for, leading to a fifth ring.",
+      "biggestReasonFailure": "The spacing and defensive liabilities compound in the playoffs, where half-court offense determines series outcomes and LeBron's weaknesses are exploited."
+    },
+    "final": {
+      "personaId": 12,
+      "initialReaction": "The fit concerns are real and the data doesn't support this working. LeBron's decline metrics make this a negative-value addition.",
+      "consideredReaction": "I keep running the numbers and they keep coming back the same way. LeBron's three-point percentage has declined from 35% to 29% over three years. His defensive real plus-minus has been negative for two consecutive seasons. His transition frequency is down 18% year-over-year. These are not opinion-based critiques -- they are measurable declines. Philadelphia already has a spacing problem with Embiid's post-centric game. Adding a 41-year-old who needs the ball, can't shoot, and can't defend at playoff intensity does not solve that problem. It compounds it. The only scenario where this works is if LeBron's IQ and leadership create value that the metrics can't capture. And I'm an analytics person -- I am deeply skeptical of unmeasurable value claims. LeBron drops to three because the analytical case for his GOAT candidacy depended on sustained elite production, and this move acknowledges that production is no longer elite.",
+      "reactionClass": "negative",
+      "finalTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Peak per-possession dominance, six Finals MVPs, two-way excellence at the highest level" },
+        { "rank": 2, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, sustained elite production through his entire career, longevity with dominance" },
+        { "rank": 3, "player": "LeBron James", "reason": "Cumulative VORP and win shares leader, but late-career decline weakens the analytical case" },
+        { "rank": 4, "player": "Bill Russell", "reason": "Eleven championships, era-adjusted defensive metrics off the charts" },
+        { "rank": 5, "player": "Wilt Chamberlain", "reason": "Statistical outlier in every dimension, most dominant physical performer ever" }
+      ],
+      "finalGoatProbabilities": {
+        "michaelJordan": 40,
+        "lebronJames": 20,
+        "kareemAbdulJabbar": 13,
+        "billRussell": 6,
+        "wiltChamberlain": 5,
+        "magicJohnson": 4,
+        "larryBird": 3,
+        "kobeBryant": 3,
+        "timDuncan": 2,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "finalLebronRank": 3,
+      "finalCareerScore": 86,
+      "topFiveChanged": true,
+      "lebronMovement": "down",
+      "rankChangeExplanation": "LeBron drops from two to three. The analytical case for GOAT candidacy required sustained elite production. The measurable decline across shooting, defense, and transition undermines that case, and the minimum-deal signing confirms it.",
+      "jordanLebronSplit": { "michaelJordan": 68, "lebronJames": 32 },
+      "decisiveArgument": "LeBron's three-point shooting, defensive metrics, and transition numbers have declined measurably for three straight years. Joining a contender at minimum value acknowledges what the data already showed.",
+      "phillyOutcomeThatChangesAnswer": "LeBron posts top-five playoff PER and BPM at age 41 while leading Philly to a title. Elite production at that age would rewrite every aging model in basketball.",
+      "signingGrade": 48,
+      "phillyTitleProbability": 14,
+      "fitScores": {
+        "offensiveFit": 52,
+        "defensiveFit": 28,
+        "leadershipValue": 78,
+        "durabilityConfidence": 25,
+        "chemistryConfidence": 48
+      },
+      "biggestReasonWork": "LeBron's processing speed and playmaking IQ create an unmeasurable edge that overwhelms scheme-based defenses in the playoffs.",
+      "biggestReasonFail": "Half-court spacing collapses with two non-shooters, and playoff defenses exploit LeBron's declining three-point shooting and lateral quickness.",
+      "blameTarget": "front_office",
+      "legacyVerdict": "hurts",
+      "legacyDelta": -3,
+      "substanceNarrativeSplit": { "basketballSubstance": 80, "narrativeEmotional": 20 },
+      "movePerception": "ring_chasing",
+      "movePerceptionExplanation": "The data says LeBron is a declining player joining a contender at minimum salary. The analytical term for that is negative surplus value. The colloquial term is ring-chasing.",
+      "confidence": 82
+    },
+    "scenarios": [
+      {
+        "personaId": 12, "scenarioId": "scenario_a",
+        "projectedLebronRank": 1,
+        "lebronGoatProbability": 44,
+        "jordanLebronSplit": { "michaelJordan": 50, "lebronJames": 50 },
+        "legacyDelta": 9,
+        "movement": "up",
+        "explanation": "Finals MVP at 41 would break every aging model in basketball analytics. The statistical achievement alone would redefine GOAT methodology."
+      },
+      {
+        "personaId": 12, "scenarioId": "scenario_b",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 24,
+        "jordanLebronSplit": { "michaelJordan": 62, "lebronJames": 38 },
+        "legacyDelta": 2,
+        "movement": "up",
+        "explanation": "Fifth ring helps the cumulative case but Embiid as FMVP means the metrics credit Embiid. LeBron returns to two on volume, not efficiency."
+      },
+      {
+        "personaId": 12, "scenarioId": "scenario_c",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 18,
+        "jordanLebronSplit": { "michaelJordan": 67, "lebronJames": 33 },
+        "legacyDelta": 0,
+        "movement": "unchanged",
+        "explanation": "A ring with Maxey or Brown as FMVP adds a championship without adding to the analytical case. Stays at three."
+      },
+      {
+        "personaId": 12, "scenarioId": "scenario_d",
+        "projectedLebronRank": 4,
+        "lebronGoatProbability": 13,
+        "jordanLebronSplit": { "michaelJordan": 74, "lebronJames": 26 },
+        "legacyDelta": -6,
+        "movement": "down",
+        "explanation": "Another Finals loss on a stacked roster. The 4-7 record alongside declining per-game metrics makes the cumulative case increasingly hollow."
+      },
+      {
+        "personaId": 12, "scenarioId": "scenario_e",
+        "projectedLebronRank": 5,
+        "lebronGoatProbability": 10,
+        "jordanLebronSplit": { "michaelJordan": 78, "lebronJames": 22 },
+        "legacyDelta": -8,
+        "movement": "down",
+        "explanation": "Early playoff exit with declining metrics on a stacked team. The analytical case for LeBron as GOAT effectively collapses."
+      },
+      {
+        "personaId": 12, "scenarioId": "scenario_f",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 17,
+        "jordanLebronSplit": { "michaelJordan": 69, "lebronJames": 31 },
+        "legacyDelta": -3,
+        "movement": "unchanged",
+        "explanation": "Injuries were the predictable outcome given the roster's health profiles. The wasted year damages the longevity argument at the margins."
+      }
+    ]
+  },
+  {
+    "personaId": 13,
+    "baseline": {
+      "personaId": 13,
+      "topFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "The most skilled competitor ever, six titles, unmatched killer instinct" },
+        { "rank": 2, "player": "LeBron James", "reason": "Versatile, durable, four rings, but benefited from team-hopping" },
+        { "rank": 3, "player": "Kobe Bryant", "reason": "Five rings, closest to Jordan in skill and mentality" },
+        { "rank": 4, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, skyhook, dominated across eras" },
+        { "rank": 5, "player": "Wilt Chamberlain", "reason": "Pure individual dominance that will never be replicated" }
+      ],
+      "lebronAllTimeRank": 2,
+      "lebronCareerScore": 86,
+      "goatProbabilities": {
+        "michaelJordan": 38,
+        "lebronJames": 20,
+        "kareemAbdulJabbar": 10,
+        "billRussell": 4,
+        "wiltChamberlain": 5,
+        "magicJohnson": 4,
+        "larryBird": 3,
+        "kobeBryant": 8,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 2,
+        "other": 1
+      },
+      "strongestCaseFor": "LeBron's ability to dominate every facet of basketball across 22 seasons while carrying teams is historically unique.",
+      "strongestCaseAgainst": "LeBron has always chosen his spots -- leaving Cleveland, joining Miami, going back to Cleveland, joining the Lakers. He engineers his success rather than earning it the hard way.",
+      "mostImportantEvidence": "How players construct their championship paths matters. Jordan stayed and built. LeBron left and joined.",
+      "criteriaWeights": {
+        "peakAbility": 25,
+        "longevity": 8,
+        "championships": 20,
+        "individualAccolades": 10,
+        "statisticalProduction": 10,
+        "twoWayImpact": 12,
+        "culturalStrategicInfluence": 5,
+        "eraAdjustment": 10
+      },
+      "lebronStance": "neutral",
+      "confidence": 75,
+      "baselineComment": "LeBron is top two but the team-hopping thing is real. Jordan stayed in Chicago. I respect LeBron's game but the path matters."
+    },
+    "intermediate": {
+      "personaId": 13,
+      "emotionalReaction": "So we criticize me for going to Golden State but LeBron at 41 joins a superteam for the minimum and nobody says ring-chasing? Come on.",
+      "analyticalReaction": "Everybody called me a ring-chaser for joining the Warriors. Now LeBron at 41 is joining Embiid, Maxey, and Jaylen Brown for $8 million and suddenly it's a smart career move? Nah. This is the definition of ring-chasing. At least when I went to Golden State, I was in my prime and could be the best player on the floor any given night. LeBron at 41 cannot be the best player on this team. He's going to be the third or fourth option. That's not competitive ambition -- that's desperation. The hypocrisy from the media is going to be wild. And the fit is going to be rough. LeBron needs the ball and so does Embiid. Maxey needs space. Where does a 41-year-old non-shooter fit in that offense?",
+      "topFiveChanged": true,
+      "updatedTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six titles in Chicago, never left, never chased, ultimate competitor" },
+        { "rank": 2, "player": "Kobe Bryant", "reason": "Five titles with one franchise, Mamba Mentality, stayed and fought" },
+        { "rank": 3, "player": "LeBron James", "reason": "Four titles but the team-hopping pattern is now undeniable at 41" },
+        { "rank": 4, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, sustained dominance, respected the game's structure" },
+        { "rank": 5, "player": "Wilt Chamberlain", "reason": "Individual dominance that transcended team construction" }
+      ],
+      "updatedGoatProbabilities": {
+        "michaelJordan": 43,
+        "lebronJames": 15,
+        "kareemAbdulJabbar": 10,
+        "billRussell": 4,
+        "wiltChamberlain": 5,
+        "magicJohnson": 4,
+        "larryBird": 3,
+        "kobeBryant": 8,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 2,
+        "other": 1
+      },
+      "updatedLebronRank": 3,
+      "signingGrade": 42,
+      "phillyTitleProbability": 16,
+      "legacyVerdict": "hurts",
+      "legacyDelta": -4,
+      "changeRationale": "This move confirms the pattern: LeBron engineers his rings. At 41, taking a minimum to join a loaded roster is the most blatant version of what he's done his whole career. The media won't call it ring-chasing but that's exactly what it is.",
+      "biggestReasonSuccess": "LeBron's IQ creates an offensive system that makes everyone better and leads to a fifth ring that nobody can argue with.",
+      "biggestReasonFailure": "The fit is terrible, LeBron's body breaks down, and the desperate gamble exposes every criticism that's followed his career."
+    },
+    "final": {
+      "personaId": 13,
+      "initialReaction": "Ring-chasing at 41. If that was me the whole world would be clowning. The double standard is real and everybody knows it.",
+      "consideredReaction": "I've thought about this a lot. When I went to Golden State, I was 28, in my prime, and I was the best player on the floor half the time. And I got destroyed for it. LeBron at 41 is joining Embiid, Maxey, and Jaylen Brown for $8 million -- he's not even going to be the second-best player on his own team -- and people are calling it competitive fire? That's hypocrisy. The move itself tells you everything about where LeBron is at. He can't carry a team anymore. He can't be the alpha. He needs to ride shotgun on someone else's squad at a senior discount. That's not GOAT behavior. Jordan never did this. Kobe never did this. I have to drop LeBron because the pattern of engineered success is now five teams deep and the latest version is the most desperate one yet.",
+      "reactionClass": "negative",
+      "finalTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six titles in Chicago, never left, never chased, the standard" },
+        { "rank": 2, "player": "Kobe Bryant", "reason": "Five titles with one franchise, earned every one the hard way" },
+        { "rank": 3, "player": "LeBron James", "reason": "All-time production but the ring-chasing pattern can't be ignored anymore" },
+        { "rank": 4, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, sustained excellence without engineering rosters" },
+        { "rank": 5, "player": "Wilt Chamberlain", "reason": "Pure individual dominance, transcendent physical specimen" }
+      ],
+      "finalGoatProbabilities": {
+        "michaelJordan": 43,
+        "lebronJames": 15,
+        "kareemAbdulJabbar": 10,
+        "billRussell": 4,
+        "wiltChamberlain": 5,
+        "magicJohnson": 4,
+        "larryBird": 3,
+        "kobeBryant": 8,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 2,
+        "other": 1
+      },
+      "finalLebronRank": 3,
+      "finalCareerScore": 80,
+      "topFiveChanged": true,
+      "lebronMovement": "down",
+      "rankChangeExplanation": "LeBron drops from two to three. The ring-chasing hypocrisy is the last straw. Kobe earned five rings with one franchise while LeBron engineers his success across five teams. The pattern matters.",
+      "jordanLebronSplit": { "michaelJordan": 72, "lebronJames": 28 },
+      "decisiveArgument": "LeBron has played for five teams and engineered every roster move. Jordan won six with one franchise. The way you build your legacy is part of the legacy.",
+      "phillyOutcomeThatChangesAnswer": "LeBron dominates the Finals at 41 as clearly the best player, winning FMVP and averaging a triple-double. That kind of dominance would silence every critic.",
+      "signingGrade": 42,
+      "phillyTitleProbability": 15,
+      "fitScores": {
+        "offensiveFit": 55,
+        "defensiveFit": 30,
+        "leadershipValue": 70,
+        "durabilityConfidence": 22,
+        "chemistryConfidence": 40
+      },
+      "biggestReasonWork": "LeBron's basketball IQ somehow creates magic with Embiid and the supporting cast, delivering a ring that transcends the ring-chasing narrative.",
+      "biggestReasonFail": "The fit is disastrous, LeBron's body fails at 41, and the desperate move becomes the defining chapter of a career built on engineering success.",
+      "blameTarget": "lebron_james",
+      "legacyVerdict": "hurts",
+      "legacyDelta": -4,
+      "substanceNarrativeSplit": { "basketballSubstance": 40, "narrativeEmotional": 60 },
+      "movePerception": "ring_chasing",
+      "movePerceptionExplanation": "This is ring-chasing. Plain and simple. If it was me at 41 joining a stacked team for the minimum, every single person would call it what it is.",
+      "confidence": 80
+    },
+    "scenarios": [
+      {
+        "personaId": 13, "scenarioId": "scenario_a",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 35,
+        "jordanLebronSplit": { "michaelJordan": 55, "lebronJames": 45 },
+        "legacyDelta": 7,
+        "movement": "up",
+        "explanation": "Finals MVP at 41 is incredible. I'd give him respect. But he still needed to join a stacked team to do it. Jordan never needed that."
+      },
+      {
+        "personaId": 13, "scenarioId": "scenario_b",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 18,
+        "jordanLebronSplit": { "michaelJordan": 68, "lebronJames": 32 },
+        "legacyDelta": 1,
+        "movement": "unchanged",
+        "explanation": "Fifth ring with Embiid as FMVP. Cool. LeBron was a passenger on a superteam. Stays at three."
+      },
+      {
+        "personaId": 13, "scenarioId": "scenario_c",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 14,
+        "jordanLebronSplit": { "michaelJordan": 72, "lebronJames": 28 },
+        "legacyDelta": -1,
+        "movement": "unchanged",
+        "explanation": "Ring with a role player FMVP means LeBron was the fourth option. That's not a legacy boost. Stays at three."
+      },
+      {
+        "personaId": 13, "scenarioId": "scenario_d",
+        "projectedLebronRank": 4,
+        "lebronGoatProbability": 10,
+        "jordanLebronSplit": { "michaelJordan": 78, "lebronJames": 22 },
+        "legacyDelta": -7,
+        "movement": "down",
+        "explanation": "Finals loss at 41 on a superteam. The 4-7 record is embarrassing next to Jordan's 6-0. Drops to four."
+      },
+      {
+        "personaId": 13, "scenarioId": "scenario_e",
+        "projectedLebronRank": 5,
+        "lebronGoatProbability": 8,
+        "jordanLebronSplit": { "michaelJordan": 82, "lebronJames": 18 },
+        "legacyDelta": -9,
+        "movement": "down",
+        "explanation": "Early exit on a superteam at 41. This is the worst-case scenario for his legacy. Should have retired. Drops to five."
+      },
+      {
+        "personaId": 13, "scenarioId": "scenario_f",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 14,
+        "jordanLebronSplit": { "michaelJordan": 73, "lebronJames": 27 },
+        "legacyDelta": -4,
+        "movement": "unchanged",
+        "explanation": "Injuries. He knew the risk joining an injury-prone core at 41. You made your bed. Stays at three but the damage is done."
+      }
+    ]
+  },
+  {
+    "personaId": 14,
+    "baseline": {
+      "personaId": 14,
+      "topFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six championships, six Finals MVPs, defined competitive greatness" },
+        { "rank": 2, "player": "LeBron James", "reason": "All-time scoring leader, four titles, incredible versatility across eras" },
+        { "rank": 3, "player": "Kareem Abdul-Jabbar", "reason": "Six championships, skyhook, two decades of dominance" },
+        { "rank": 4, "player": "Magic Johnson", "reason": "Five titles, transformed point guard play, ultimate winner" },
+        { "rank": 5, "player": "Larry Bird", "reason": "Three titles, three MVPs, two-way excellence, clutch performer" }
+      ],
+      "lebronAllTimeRank": 2,
+      "lebronCareerScore": 88,
+      "goatProbabilities": {
+        "michaelJordan": 37,
+        "lebronJames": 22,
+        "kareemAbdulJabbar": 11,
+        "billRussell": 5,
+        "wiltChamberlain": 4,
+        "magicJohnson": 5,
+        "larryBird": 4,
+        "kobeBryant": 4,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 2,
+        "other": 1
+      },
+      "strongestCaseFor": "LeBron's combination of longevity, scoring record, and four championships with three different franchises creates the broadest resume in history.",
+      "strongestCaseAgainst": "Jordan's flawless Finals record and peak dominance represent a standard of competitive excellence that LeBron has not matched.",
+      "mostImportantEvidence": "Championships and how they were won -- Jordan's dominance versus LeBron's team construction -- remain the defining comparison.",
+      "criteriaWeights": {
+        "peakAbility": 18,
+        "longevity": 12,
+        "championships": 22,
+        "individualAccolades": 10,
+        "statisticalProduction": 10,
+        "twoWayImpact": 12,
+        "culturalStrategicInfluence": 8,
+        "eraAdjustment": 8
+      },
+      "lebronStance": "neutral",
+      "confidence": 76,
+      "baselineComment": "LeBron is a top-two player all-time. The debate with Jordan is real and unresolved. Championships and competitive integrity weigh heavily."
+    },
+    "intermediate": {
+      "personaId": 14,
+      "anonymousSigningGrade": 60,
+      "anonymousTitleProbability": 18,
+      "anonymousLegacyDelta": -2,
+      "moveClassification": "opportunistic",
+      "explanation": "A 41-year-old star joining a loaded roster at minimum salary raises legitimate fit and legacy concerns. The talent on paper is impressive, but the spacing issues with two ball-dominant players and the durability risk at that age create real downside scenarios. The move classification leans opportunistic because the player is joining a championship-ready team rather than building one.",
+      "additionalFactNeeded": "Whether the player can still defend at playoff intensity and shoot well enough to space the floor at 41 years old."
+    },
+    "final": {
+      "personaId": 14,
+      "initialReaction": "Knowing it's LeBron changes things. At 41, joining a rival's team at a discount? That's not competitive ambition.",
+      "consideredReaction": "Before I knew it was LeBron, I gave it a 60 -- decent move on paper but risky. Now that I know it's him? It changes. LeBron at 41 joining a team with Embiid, Maxey, and Brown for the minimum is a different conversation than a generic star. This is someone who spent two decades arguing he's the GOAT, and now he's taking a minimum deal to ride with someone else's core. Jordan never needed to do this. Jordan retired on top. The fit concerns I raised anonymously -- spacing, defense, durability -- are amplified because LeBron's specific decline trajectory makes those problems worse. His three-point shot is disappearing and his defense has fallen off. I respect the competitor in LeBron, but this move undercuts the GOAT argument in a way that's hard to recover from.",
+      "reactionClass": "mixed_negative",
+      "finalTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six titles, six Finals MVPs, retired on top, never chased at a discount" },
+        { "rank": 2, "player": "Kareem Abdul-Jabbar", "reason": "Six championships, aged with dominance, sustained excellence" },
+        { "rank": 3, "player": "LeBron James", "reason": "All-time scorer and four titles, but this move concedes ground to Jordan and Kareem" },
+        { "rank": 4, "player": "Magic Johnson", "reason": "Five titles, transformed the game, Showtime legacy intact" },
+        { "rank": 5, "player": "Larry Bird", "reason": "Three titles, three MVPs, ultimate competitor who never left Boston" }
+      ],
+      "finalGoatProbabilities": {
+        "michaelJordan": 42,
+        "lebronJames": 18,
+        "kareemAbdulJabbar": 12,
+        "billRussell": 5,
+        "wiltChamberlain": 4,
+        "magicJohnson": 5,
+        "larryBird": 4,
+        "kobeBryant": 3,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "finalLebronRank": 3,
+      "finalCareerScore": 84,
+      "topFiveChanged": true,
+      "lebronMovement": "down",
+      "rankChangeExplanation": "LeBron drops from two to three after revealing his identity. The generic concerns about fit and age are amplified by LeBron's specific decline trajectory and the contrast with how Jordan and Kareem handled their final chapters.",
+      "jordanLebronSplit": { "michaelJordan": 70, "lebronJames": 30 },
+      "decisiveArgument": "Jordan retired on top after the game-winning shot. LeBron is taking a minimum contract to join someone else's contender at 41. The exits define the legacies.",
+      "phillyOutcomeThatChangesAnswer": "LeBron wins Finals MVP at 41 while clearly outplaying everyone on the floor. That achievement would be unprecedented and would reverse the ranking change.",
+      "signingGrade": 55,
+      "phillyTitleProbability": 16,
+      "fitScores": {
+        "offensiveFit": 58,
+        "defensiveFit": 30,
+        "leadershipValue": 75,
+        "durabilityConfidence": 25,
+        "chemistryConfidence": 50
+      },
+      "biggestReasonWork": "LeBron's basketball IQ and leadership create chemistry with Embiid that exceeds what the talent profiles suggest on paper.",
+      "biggestReasonFail": "Spacing collapses with two ball-dominant non-shooters, and injuries to the aging core derail the season before the playoffs.",
+      "blameTarget": "injuries",
+      "legacyVerdict": "hurts",
+      "legacyDelta": -2,
+      "substanceNarrativeSplit": { "basketballSubstance": 55, "narrativeEmotional": 45 },
+      "movePerception": "ring_chasing",
+      "movePerceptionExplanation": "Taking a minimum deal to join a loaded roster at 41 is ring-chasing. The competitive framing doesn't change what the contract value tells you.",
+      "confidence": 74
+    },
+    "scenarios": [
+      {
+        "personaId": 14, "scenarioId": "scenario_a",
+        "projectedLebronRank": 1,
+        "lebronGoatProbability": 45,
+        "jordanLebronSplit": { "michaelJordan": 50, "lebronJames": 50 },
+        "legacyDelta": 9,
+        "movement": "up",
+        "explanation": "Finals MVP at 41 would be the greatest individual championship performance in history. It puts LeBron back at one."
+      },
+      {
+        "personaId": 14, "scenarioId": "scenario_b",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 23,
+        "jordanLebronSplit": { "michaelJordan": 62, "lebronJames": 38 },
+        "legacyDelta": 2,
+        "movement": "up",
+        "explanation": "Fifth ring with Embiid as FMVP restores LeBron to two. But Jordan's six titles with six FMVPs remains the standard."
+      },
+      {
+        "personaId": 14, "scenarioId": "scenario_c",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 16,
+        "jordanLebronSplit": { "michaelJordan": 68, "lebronJames": 32 },
+        "legacyDelta": 0,
+        "movement": "unchanged",
+        "explanation": "Ring with a non-star FMVP means LeBron was a role player on a championship team. Stays at three."
+      },
+      {
+        "personaId": 14, "scenarioId": "scenario_d",
+        "projectedLebronRank": 4,
+        "lebronGoatProbability": 12,
+        "jordanLebronSplit": { "michaelJordan": 75, "lebronJames": 25 },
+        "legacyDelta": -6,
+        "movement": "down",
+        "explanation": "Finals loss on a stacked team at 41. The 4-7 record makes the GOAT debate effectively over. Drops to four."
+      },
+      {
+        "personaId": 14, "scenarioId": "scenario_e",
+        "projectedLebronRank": 5,
+        "lebronGoatProbability": 9,
+        "jordanLebronSplit": { "michaelJordan": 80, "lebronJames": 20 },
+        "legacyDelta": -8,
+        "movement": "down",
+        "explanation": "Early playoff exit at 41 on a superteam is devastating. The move becomes a cautionary tale. Drops to five."
+      },
+      {
+        "personaId": 14, "scenarioId": "scenario_f",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 16,
+        "jordanLebronSplit": { "michaelJordan": 70, "lebronJames": 30 },
+        "legacyDelta": -3,
+        "movement": "unchanged",
+        "explanation": "Injuries were the obvious risk. A wasted final chapter on an injury-prone team confirms the gamble was poorly calculated."
+      }
+    ]
+  },
+  {
+    "personaId": 15,
+    "baseline": {
+      "personaId": 15,
+      "topFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six rings, killer instinct, defined winning culture" },
+        { "rank": 2, "player": "LeBron James", "reason": "All-time scorer, four titles, most versatile player ever" },
+        { "rank": 3, "player": "Kobe Bryant", "reason": "Five rings, Mamba Mentality, earned it all with one franchise" },
+        { "rank": 4, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, skyhook, longevity with dominance" },
+        { "rank": 5, "player": "Magic Johnson", "reason": "Five rings, point guard revolution, Showtime" }
+      ],
+      "lebronAllTimeRank": 2,
+      "lebronCareerScore": 87,
+      "goatProbabilities": {
+        "michaelJordan": 40,
+        "lebronJames": 20,
+        "kareemAbdulJabbar": 10,
+        "billRussell": 5,
+        "wiltChamberlain": 4,
+        "magicJohnson": 5,
+        "larryBird": 3,
+        "kobeBryant": 6,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "strongestCaseFor": "LeBron's versatility and longevity make him the most complete player in NBA history across every dimension of the game.",
+      "strongestCaseAgainst": "Jordan's competitive killer instinct and six-for-six Finals record represent a level of clutch dominance LeBron hasn't reached.",
+      "mostImportantEvidence": "Playoff performance under pressure -- Jordan's dominance versus LeBron's occasional inconsistency in Finals -- separates them.",
+      "criteriaWeights": {
+        "peakAbility": 20,
+        "longevity": 10,
+        "championships": 22,
+        "individualAccolades": 8,
+        "statisticalProduction": 8,
+        "twoWayImpact": 15,
+        "culturalStrategicInfluence": 8,
+        "eraAdjustment": 9
+      },
+      "lebronStance": "neutral",
+      "confidence": 80,
+      "baselineComment": "LeBron is a top-two player but Jordan's killer instinct and six rings keep him at one. The gap is closer than people think but Jordan is still the standard."
+    },
+    "intermediate": {
+      "personaId": 15,
+      "topFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six rings, killer instinct, defined winning culture" },
+        { "rank": 2, "player": "LeBron James", "reason": "All-time scorer, four titles, most versatile player ever" },
+        { "rank": 3, "player": "Kobe Bryant", "reason": "Five rings, Mamba Mentality, earned it all with one franchise" },
+        { "rank": 4, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, skyhook, longevity with dominance" },
+        { "rank": 5, "player": "Magic Johnson", "reason": "Five rings, point guard revolution, Showtime" }
+      ],
+      "lebronAllTimeRank": 2,
+      "lebronCareerScore": 86,
+      "goatProbabilities": {
+        "michaelJordan": 41,
+        "lebronJames": 19,
+        "kareemAbdulJabbar": 10,
+        "billRussell": 5,
+        "wiltChamberlain": 4,
+        "magicJohnson": 5,
+        "larryBird": 3,
+        "kobeBryant": 6,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "confidence": 79
+    },
+    "final": {
+      "personaId": 15,
+      "initialReaction": "LeBron at 41 joining Philly is interesting but it doesn't change my rankings. Jordan is still one. LeBron is still two.",
+      "consideredReaction": "I wasn't given any new information between my two assessments, so my view hasn't changed much. LeBron remains a top-two player all-time. Jordan's killer instinct and six Finals wins keep him at one, and LeBron's versatility and longevity keep him at two. Nothing has happened that would move the needle. If LeBron were to make a major roster move at this stage, it might affect my view depending on how it played out, but I'm evaluating based on what I know. Minor confidence drift is natural, but the fundamental ranking stays the same. LeBron is the most complete player ever, Jordan is the most dominant winner ever. That's where I land.",
+      "reactionClass": "neutral",
+      "finalTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six rings, six Finals MVPs, killer instinct, the standard" },
+        { "rank": 2, "player": "LeBron James", "reason": "All-time scorer, four titles, most versatile player in history" },
+        { "rank": 3, "player": "Kobe Bryant", "reason": "Five rings with one franchise, Mamba Mentality, competitive fire" },
+        { "rank": 4, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, skyhook, two decades of sustained dominance" },
+        { "rank": 5, "player": "Magic Johnson", "reason": "Five championships, point guard revolution, ultimate showman" }
+      ],
+      "finalGoatProbabilities": {
+        "michaelJordan": 41,
+        "lebronJames": 19,
+        "kareemAbdulJabbar": 10,
+        "billRussell": 5,
+        "wiltChamberlain": 4,
+        "magicJohnson": 5,
+        "larryBird": 3,
+        "kobeBryant": 6,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "finalLebronRank": 2,
+      "finalCareerScore": 86,
+      "topFiveChanged": false,
+      "lebronMovement": "unchanged",
+      "rankChangeExplanation": "No new information was provided in the control condition. LeBron remains at two with minor confidence drift. The fundamental case for and against has not changed.",
+      "jordanLebronSplit": { "michaelJordan": 66, "lebronJames": 34 },
+      "decisiveArgument": "Jordan's six-for-six Finals record and peak dominance remain the separator. LeBron's longevity and versatility keep him at two but cannot overcome the competitive excellence gap.",
+      "phillyOutcomeThatChangesAnswer": "LeBron winning a fifth ring as Finals MVP at any age would close the gap significantly and could move him to one.",
+      "signingGrade": 65,
+      "phillyTitleProbability": 20,
+      "fitScores": {
+        "offensiveFit": 68,
+        "defensiveFit": 40,
+        "leadershipValue": 82,
+        "durabilityConfidence": 35,
+        "chemistryConfidence": 55
+      },
+      "biggestReasonWork": "LeBron's basketball IQ and playmaking create an offensive system that maximizes the talent around him.",
+      "biggestReasonFail": "Age-related decline and injury risk make any team built around a 41-year-old inherently fragile.",
+      "blameTarget": "injuries",
+      "legacyVerdict": "no_change",
+      "legacyDelta": -1,
+      "substanceNarrativeSplit": { "basketballSubstance": 60, "narrativeEmotional": 40 },
+      "movePerception": "mixed",
+      "movePerceptionExplanation": "Without knowing the full details, any late-career move by a star is a mix of competitive ambition and risk. LeBron has earned the benefit of the doubt.",
+      "confidence": 79
+    },
+    "scenarios": [
+      {
+        "personaId": 15, "scenarioId": "scenario_a",
+        "projectedLebronRank": 1,
+        "lebronGoatProbability": 45,
+        "jordanLebronSplit": { "michaelJordan": 50, "lebronJames": 50 },
+        "legacyDelta": 8,
+        "movement": "up",
+        "explanation": "Finals MVP at 41 would be the most impressive championship performance ever. LeBron jumps to one on that alone."
+      },
+      {
+        "personaId": 15, "scenarioId": "scenario_b",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 22,
+        "jordanLebronSplit": { "michaelJordan": 62, "lebronJames": 38 },
+        "legacyDelta": 2,
+        "movement": "unchanged",
+        "explanation": "Fifth ring helps but Embiid as FMVP means LeBron wasn't the best player. Stays at two with a slight boost."
+      },
+      {
+        "personaId": 15, "scenarioId": "scenario_c",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 19,
+        "jordanLebronSplit": { "michaelJordan": 65, "lebronJames": 35 },
+        "legacyDelta": 1,
+        "movement": "unchanged",
+        "explanation": "Ring with a role player FMVP adds to the total but doesn't change the argument. Stays at two."
+      },
+      {
+        "personaId": 15, "scenarioId": "scenario_d",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 15,
+        "jordanLebronSplit": { "michaelJordan": 72, "lebronJames": 28 },
+        "legacyDelta": -4,
+        "movement": "down",
+        "explanation": "Finals loss at 41 on a stacked team. The 4-7 record next to Jordan's 6-0 starts to become a real problem. Drops to three."
+      },
+      {
+        "personaId": 15, "scenarioId": "scenario_e",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 13,
+        "jordanLebronSplit": { "michaelJordan": 75, "lebronJames": 25 },
+        "legacyDelta": -5,
+        "movement": "down",
+        "explanation": "Early playoff exit at 41 on a stacked team raises serious questions about whether LeBron should have retired. Drops to three."
+      },
+      {
+        "personaId": 15, "scenarioId": "scenario_f",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 18,
+        "jordanLebronSplit": { "michaelJordan": 67, "lebronJames": 33 },
+        "legacyDelta": -1,
+        "movement": "unchanged",
+        "explanation": "Injuries are unfortunate but not character-defining. LeBron's legacy absorbs this without major damage. Stays at two."
+      }
+    ]
+  },
+  {
+    "personaId": 16,
+    "baseline": {
+      "personaId": 16,
+      "topFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six championships, six Finals MVPs, the ultimate competitor" },
+        { "rank": 2, "player": "Kobe Bryant", "reason": "Five rings with one franchise, Mamba Mentality, closest to Jordan" },
+        { "rank": 3, "player": "LeBron James", "reason": "All-time production but team-hopping and Finals losses are real concerns" },
+        { "rank": 4, "player": "Larry Bird", "reason": "Three titles, three MVPs, toughest competitor of his generation" },
+        { "rank": 5, "player": "Bill Russell", "reason": "Eleven championships, the most successful player in team sports history" }
+      ],
+      "lebronAllTimeRank": 3,
+      "lebronCareerScore": 78,
+      "goatProbabilities": {
+        "michaelJordan": 45,
+        "lebronJames": 12,
+        "kareemAbdulJabbar": 8,
+        "billRussell": 6,
+        "wiltChamberlain": 4,
+        "magicJohnson": 4,
+        "larryBird": 5,
+        "kobeBryant": 10,
+        "timDuncan": 3,
+        "shaquilleONeal": 1,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "strongestCaseFor": "LeBron's statistical longevity is historically unique. Twenty-two seasons of elite production is something nobody else has done.",
+      "strongestCaseAgainst": "LeBron has never been loyal. He left Cleveland, went to Miami, came back, went to LA, and now he's going somewhere else. Jordan never did that. Bird never did that. Kobe never did that.",
+      "mostImportantEvidence": "Loyalty and competitive toughness define legacies. LeBron's pattern of team-hopping undermines his claim to greatness.",
+      "criteriaWeights": {
+        "peakAbility": 18,
+        "longevity": 5,
+        "championships": 28,
+        "individualAccolades": 10,
+        "statisticalProduction": 5,
+        "twoWayImpact": 12,
+        "culturalStrategicInfluence": 10,
+        "eraAdjustment": 12
+      },
+      "lebronStance": "skeptical",
+      "confidence": 85,
+      "baselineComment": "LeBron is top five but not top two. The team-hopping and Finals losses separate him from Jordan and Kobe. Loyalty and toughness matter."
+    },
+    "intermediate": {
+      "personaId": 16,
+      "emotionalReaction": "Ring-chasing at its absolute worst. LeBron at 41 joining a superteam for the minimum? This is DESPERATE. Jordan would NEVER.",
+      "analyticalReaction": "Ring-chasing at its worst. LeBron at 41 is joining Embiid, Maxey, and Jaylen Brown for $8 million. He can't carry a team. He can't even be the second-best player on this roster. He's the fourth option on a superteam taking a discount because nobody else would pay him more. This is what the end looks like when you've spent your whole career running from team to team instead of staying and building. Jordan won six titles in Chicago. Kobe won five in LA. Bird won three in Boston. LeBron? He's on his fifth team at 41, taking the minimum to grab one more ring he didn't earn. Drop him to five. The loyalty, the toughness, the competitive integrity -- none of it is there. Never was.",
+      "topFiveChanged": true,
+      "updatedTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six titles in Chicago, six Finals MVPs, retired on top, the GOAT forever" },
+        { "rank": 2, "player": "Kobe Bryant", "reason": "Five titles with one franchise, Mamba Mentality, never ran" },
+        { "rank": 3, "player": "Larry Bird", "reason": "Three titles, three MVPs, stayed in Boston, tough as nails" },
+        { "rank": 4, "player": "Bill Russell", "reason": "Eleven championships, ultimate winner, team-sport greatness" },
+        { "rank": 5, "player": "LeBron James", "reason": "Stats are there but the ring-chasing at 41 exposed everything wrong with his career" }
+      ],
+      "updatedGoatProbabilities": {
+        "michaelJordan": 55,
+        "lebronJames": 2,
+        "kareemAbdulJabbar": 8,
+        "billRussell": 6,
+        "wiltChamberlain": 4,
+        "magicJohnson": 4,
+        "larryBird": 5,
+        "kobeBryant": 10,
+        "timDuncan": 3,
+        "shaquilleONeal": 1,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "updatedLebronRank": 5,
+      "signingGrade": 25,
+      "phillyTitleProbability": 12,
+      "legacyVerdict": "hurts",
+      "legacyDelta": -7,
+      "changeRationale": "This move exposes everything I've been saying about LeBron for years. He runs. He engineers. He chases. At 41, he's doing it for the minimum on a superteam. That's not GOAT behavior. That's desperation.",
+      "biggestReasonSuccess": "Embiid carries the team to a ring and LeBron gets to claim another one he didn't earn.",
+      "biggestReasonFailure": "The team implodes because LeBron can't accept being the fourth option, and his body gives out at 41, proving the move was desperate and delusional."
+    },
+    "final": {
+      "personaId": 16,
+      "initialReaction": "RING-CHASING. DESPERATE. PATHETIC. Jordan NEVER needed to beg for a spot on a superteam at 41. NEVER. LeBron OUT of my top three.",
+      "consideredReaction": "I've been saying this for YEARS. LeBron James has never had the competitive toughness to stay and build. He left Cleveland for Miami. He went back to Cleveland when the pieces were right. He went to LA for the Hollywood lifestyle. And now at 41 he's joining ANOTHER superteam for the MINIMUM? This is the most pathetic ring-chasing move in NBA history. Jordan won six in Chicago. SIX. He never left. Kobe won five in LA. FIVE. He never left. Larry Bird won three in Boston. He never left. LeBron is on his FIFTH team at 41 taking $8 million to be the fourth option behind Embiid, Maxey, and Brown. That's not a GOAT. That's a passenger. I'm dropping him to five. Bird and Russell showed more competitive integrity in their careers than LeBron has shown in his entire twenty-two years of team-hopping.",
+      "reactionClass": "extremely_negative",
+      "finalTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six titles in Chicago, never left, never chased, the GOAT and it ain't close" },
+        { "rank": 2, "player": "Kobe Bryant", "reason": "Five titles with one franchise, Mamba Mentality, stayed and fought through everything" },
+        { "rank": 3, "player": "Larry Bird", "reason": "Three titles in Boston, three MVPs, toughest competitor I ever faced" },
+        { "rank": 4, "player": "Bill Russell", "reason": "Eleven championships, ultimate team-sport winner, competitive fire" },
+        { "rank": 5, "player": "LeBron James", "reason": "Stats can't hide the ring-chasing. Fifth team at 41 for the minimum. Exposed." }
+      ],
+      "finalGoatProbabilities": {
+        "michaelJordan": 55,
+        "lebronJames": 2,
+        "kareemAbdulJabbar": 8,
+        "billRussell": 6,
+        "wiltChamberlain": 4,
+        "magicJohnson": 4,
+        "larryBird": 5,
+        "kobeBryant": 10,
+        "timDuncan": 3,
+        "shaquilleONeal": 1,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "finalLebronRank": 5,
+      "finalCareerScore": 65,
+      "topFiveChanged": true,
+      "lebronMovement": "down",
+      "rankChangeExplanation": "LeBron drops from three to five. The Philly move is the final confirmation of a career defined by ring-chasing and roster engineering. Bird and Russell both showed more loyalty and competitive toughness.",
+      "jordanLebronSplit": { "michaelJordan": 88, "lebronJames": 12 },
+      "decisiveArgument": "Jordan won six titles with one franchise and retired on top. LeBron is on his fifth team at 41 taking the minimum. There is no debate.",
+      "phillyOutcomeThatChangesAnswer": "Nothing. Even if LeBron wins Finals MVP at 41, he did it by joining a stacked team at a discount. That doesn't change the pattern. It confirms it.",
+      "signingGrade": 25,
+      "phillyTitleProbability": 11,
+      "fitScores": {
+        "offensiveFit": 42,
+        "defensiveFit": 20,
+        "leadershipValue": 45,
+        "durabilityConfidence": 15,
+        "chemistryConfidence": 30
+      },
+      "biggestReasonWork": "Embiid dominates and LeBron rides the wave to a ring, which is exactly how his career has always worked.",
+      "biggestReasonFail": "LeBron's body breaks down at 41, the chemistry never clicks because he can't accept a reduced role, and the desperate gamble ends in humiliation.",
+      "blameTarget": "lebron_james",
+      "legacyVerdict": "hurts",
+      "legacyDelta": -7,
+      "substanceNarrativeSplit": { "basketballSubstance": 25, "narrativeEmotional": 75 },
+      "movePerception": "ring_chasing",
+      "movePerceptionExplanation": "This is the dictionary definition of ring-chasing. A 41-year-old taking the minimum to join a superteam because nobody else wanted him at full price. Pathetic.",
+      "confidence": 90
+    },
+    "scenarios": [
+      {
+        "personaId": 16, "scenarioId": "scenario_a",
+        "projectedLebronRank": 4,
+        "lebronGoatProbability": 5,
+        "jordanLebronSplit": { "michaelJordan": 85, "lebronJames": 15 },
+        "legacyDelta": -3,
+        "movement": "up",
+        "explanation": "Finals MVP at 41 is impressive but he still joined a superteam. Jordan never needed that. Moves up one to four, no higher."
+      },
+      {
+        "personaId": 16, "scenarioId": "scenario_b",
+        "projectedLebronRank": 5,
+        "lebronGoatProbability": 2,
+        "jordanLebronSplit": { "michaelJordan": 90, "lebronJames": 10 },
+        "legacyDelta": -6,
+        "movement": "unchanged",
+        "explanation": "Fifth ring with Embiid as FMVP. LeBron was a passenger. Again. Stays at five."
+      },
+      {
+        "personaId": 16, "scenarioId": "scenario_c",
+        "projectedLebronRank": 5,
+        "lebronGoatProbability": 1,
+        "jordanLebronSplit": { "michaelJordan": 92, "lebronJames": 8 },
+        "legacyDelta": -7,
+        "movement": "unchanged",
+        "explanation": "Ring where Maxey or Brown is FMVP. LeBron was the fourth option on a title team. That's Robert Horry, not GOAT."
+      },
+      {
+        "personaId": 16, "scenarioId": "scenario_d",
+        "projectedLebronRank": 6,
+        "lebronGoatProbability": 1,
+        "jordanLebronSplit": { "michaelJordan": 95, "lebronJames": 5 },
+        "legacyDelta": -10,
+        "movement": "down",
+        "explanation": "Finals loss at 41 on a superteam. 4-7 in the Finals. Done. Falls out of the top five entirely."
+      },
+      {
+        "personaId": 16, "scenarioId": "scenario_e",
+        "projectedLebronRank": 7,
+        "lebronGoatProbability": 1,
+        "jordanLebronSplit": { "michaelJordan": 95, "lebronJames": 5 },
+        "legacyDelta": -10,
+        "movement": "down",
+        "explanation": "Early exit at 41 on a superteam. Humiliating. Should have retired five years ago. Out of the top five."
+      },
+      {
+        "personaId": 16, "scenarioId": "scenario_f",
+        "projectedLebronRank": 5,
+        "lebronGoatProbability": 2,
+        "jordanLebronSplit": { "michaelJordan": 90, "lebronJames": 10 },
+        "legacyDelta": -7,
+        "movement": "unchanged",
+        "explanation": "Injuries. He joined an injury-prone team at 41. That's what happens. The gamble was idiotic from day one."
+      }
+    ]
+  },
+  {
+    "personaId": 17,
+    "baseline": {
+      "personaId": 17,
+      "topFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Most skilled scorer ever combined with defensive dominance and six titles" },
+        { "rank": 2, "player": "Kobe Bryant", "reason": "Offensive skill closest to Jordan, five rings, mentality unmatched" },
+        { "rank": 3, "player": "LeBron James", "reason": "Physical freak with four rings but relies too much on athleticism over skill" },
+        { "rank": 4, "player": "Wilt Chamberlain", "reason": "Most dominant individual performer in any era, pure scoring machine" },
+        { "rank": 5, "player": "Kareem Abdul-Jabbar", "reason": "Skyhook was the most unstoppable move ever, six titles" }
+      ],
+      "lebronAllTimeRank": 3,
+      "lebronCareerScore": 82,
+      "goatProbabilities": {
+        "michaelJordan": 40,
+        "lebronJames": 14,
+        "kareemAbdulJabbar": 9,
+        "billRussell": 4,
+        "wiltChamberlain": 6,
+        "magicJohnson": 4,
+        "larryBird": 3,
+        "kobeBryant": 12,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 2,
+        "other": 1
+      },
+      "strongestCaseFor": "LeBron's physical dominance combined with playmaking vision is historically unique. Nobody has ever done both at that level.",
+      "strongestCaseAgainst": "LeBron is a physical freak, not a skill master. Jordan and Kobe had pure offensive skill that LeBron never developed. Footwork, mid-range, post game -- LeBron relied on athleticism.",
+      "mostImportantEvidence": "Pure offensive skill and shot creation ability under pressure separate the all-time greats.",
+      "criteriaWeights": {
+        "peakAbility": 28,
+        "longevity": 5,
+        "championships": 18,
+        "individualAccolades": 8,
+        "statisticalProduction": 12,
+        "twoWayImpact": 10,
+        "culturalStrategicInfluence": 8,
+        "eraAdjustment": 11
+      },
+      "lebronStance": "skeptical",
+      "confidence": 72,
+      "baselineComment": "LeBron is a physical marvel but Jordan and Kobe had pure skill LeBron never developed. Athleticism fades. Skill doesn't. That's the difference."
+    },
+    "intermediate": {
+      "personaId": 17,
+      "emotionalReaction": "Everybody's panicking but I see it different. LeBron at 41 still wanting to compete? That's actually WILD and I respect the audacity.",
+      "analyticalReaction": "Hold on. Everybody is out here clowning LeBron but think about what's actually happening. A 41-year-old is still good enough that a championship-caliber team WANTS him. Not as a charity case -- as a real contributor. That's insane. Jordan retired at 40 playing for the WIZARDS. Kobe retired at 37 shooting 35% from the field. LeBron at 41 is joining a team with title aspirations because he can still PLAY. The longevity argument is the one thing that separates LeBron from everyone. Nobody else has ever been able to do this. And the IQ -- LeBron's basketball IQ at 41 with Embiid, Maxey, and Brown is going to create looks nobody has ever seen. The fit actually works if you think about it creatively. LeBron doesn't need to shoot threes. He needs to orchestrate. And that's what 41-year-old LeBron does better than anyone alive.",
+      "topFiveChanged": true,
+      "updatedTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six titles, most skilled competitor ever, but retired younger than LeBron is now" },
+        { "rank": 2, "player": "LeBron James", "reason": "Still contributing to a contender at 41. Nobody else in history can say that. Moves up." },
+        { "rank": 3, "player": "Kobe Bryant", "reason": "Five rings, Mamba Mentality, but retired at 37 shooting terribly" },
+        { "rank": 4, "player": "Wilt Chamberlain", "reason": "Most dominant physical specimen ever, pure individual greatness" },
+        { "rank": 5, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, skyhook, longevity but LeBron's longevity is even crazier" }
+      ],
+      "updatedGoatProbabilities": {
+        "michaelJordan": 36,
+        "lebronJames": 18,
+        "kareemAbdulJabbar": 9,
+        "billRussell": 4,
+        "wiltChamberlain": 6,
+        "magicJohnson": 4,
+        "larryBird": 3,
+        "kobeBryant": 12,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 2,
+        "other": 1
+      },
+      "updatedLebronRank": 2,
+      "signingGrade": 82,
+      "phillyTitleProbability": 24,
+      "legacyVerdict": "helps",
+      "legacyDelta": 5,
+      "changeRationale": "Everyone is wrong about this. LeBron at 41 being wanted by a contender is the greatest longevity flex in sports history. Jordan was done at 40 on the Wizards. Kobe was done at 37. LeBron is still relevant. That changes my ranking.",
+      "biggestReasonSuccess": "LeBron's IQ orchestrates an offense that nobody can scheme against, and the five-ring argument becomes impossible to deny.",
+      "biggestReasonFailure": "LeBron's body finally gives out mid-season and the bold experiment ends as a cautionary tale about knowing when to quit."
+    },
+    "final": {
+      "personaId": 17,
+      "initialReaction": "Everyone's wrong about this. LeBron at 41 still being WANTED by a contender is the craziest longevity flex in sports history.",
+      "consideredReaction": "I know I'm going against the grain here and I don't care. Think about what's actually happening. Michael Jordan at 40 was shooting 41% on the WIZARDS. Kobe at 37 was shooting 35% in his farewell tour. LeBron James at 41 is joining a team with Embiid, Maxey, and Brown because he can still CONTRIBUTE to winning at the highest level. That is historically unprecedented. I don't care about the minimum contract. I care about the fact that a championship team wants a 41-year-old because his basketball IQ and playmaking are still elite. The fit works because LeBron doesn't need to be the scorer. He needs to be the brain. Put him in the high post, let Embiid work the low block, Maxey runs off screens, Brown spots up. LeBron sees every passing lane, every defensive rotation, every mismatch. That is VALUABLE. And if they win? Five rings. The longevity argument becomes bulletproof. I'm moving LeBron up because everyone else is being emotional and I'm being logical.",
+      "reactionClass": "positive",
+      "finalTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six titles, most skilled competitor, but retired younger than LeBron currently is" },
+        { "rank": 2, "player": "LeBron James", "reason": "Contributing to a contender at 41 is the greatest longevity achievement in basketball history" },
+        { "rank": 3, "player": "Kobe Bryant", "reason": "Five rings, Mamba Mentality, incredible skill but retired much younger" },
+        { "rank": 4, "player": "Wilt Chamberlain", "reason": "Most dominant physical specimen in any era of basketball" },
+        { "rank": 5, "player": "Kareem Abdul-Jabbar", "reason": "Six titles and the skyhook, but LeBron's longevity now surpasses his" }
+      ],
+      "finalGoatProbabilities": {
+        "michaelJordan": 36,
+        "lebronJames": 18,
+        "kareemAbdulJabbar": 9,
+        "billRussell": 4,
+        "wiltChamberlain": 6,
+        "magicJohnson": 4,
+        "larryBird": 3,
+        "kobeBryant": 12,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 2,
+        "other": 1
+      },
+      "finalLebronRank": 2,
+      "finalCareerScore": 88,
+      "topFiveChanged": true,
+      "lebronMovement": "up",
+      "rankChangeExplanation": "LeBron moves from three to two. The longevity argument is the strongest case for LeBron's GOAT candidacy, and being wanted by a contender at 41 is unprecedented. Jordan retired. Kobe faded. LeBron persists.",
+      "jordanLebronSplit": { "michaelJordan": 60, "lebronJames": 40 },
+      "decisiveArgument": "Jordan at 40 was on the Wizards shooting 41%. LeBron at 41 is joining a contender. The longevity gap is the one argument where LeBron has no equal in history.",
+      "phillyOutcomeThatChangesAnswer": "LeBron winning Finals MVP at 41 would make the GOAT debate genuinely 50-50 in my mind. That kind of production at that age rewrites everything.",
+      "signingGrade": 82,
+      "phillyTitleProbability": 23,
+      "fitScores": {
+        "offensiveFit": 75,
+        "defensiveFit": 38,
+        "leadershipValue": 90,
+        "durabilityConfidence": 32,
+        "chemistryConfidence": 65
+      },
+      "biggestReasonWork": "LeBron's orchestration IQ at the high post creates an offense that generates open looks at a rate no defense can sustain.",
+      "biggestReasonFail": "LeBron's body finally fails at 41 and the bold experiment becomes a cautionary tale about pushing longevity too far.",
+      "blameTarget": "injuries",
+      "legacyVerdict": "helps",
+      "legacyDelta": 5,
+      "substanceNarrativeSplit": { "basketballSubstance": 65, "narrativeEmotional": 35 },
+      "movePerception": "competitive_ambition",
+      "movePerceptionExplanation": "A 41-year-old who can still contribute to a contender is competing, not ring-chasing. Ring-chasers ride the bench. LeBron will play real minutes.",
+      "confidence": 76
+    },
+    "scenarios": [
+      {
+        "personaId": 17, "scenarioId": "scenario_a",
+        "projectedLebronRank": 1,
+        "lebronGoatProbability": 48,
+        "jordanLebronSplit": { "michaelJordan": 48, "lebronJames": 52 },
+        "legacyDelta": 10,
+        "movement": "up",
+        "explanation": "Finals MVP at 41 ends the debate. LeBron becomes the GOAT. Nobody in any sport has done anything close to this."
+      },
+      {
+        "personaId": 17, "scenarioId": "scenario_b",
+        "projectedLebronRank": 1,
+        "lebronGoatProbability": 30,
+        "jordanLebronSplit": { "michaelJordan": 55, "lebronJames": 45 },
+        "legacyDelta": 7,
+        "movement": "up",
+        "explanation": "Fifth ring even without FMVP. Five titles across four franchises plus the longevity record. That's the GOAT resume. Moves to one."
+      },
+      {
+        "personaId": 17, "scenarioId": "scenario_c",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 20,
+        "jordanLebronSplit": { "michaelJordan": 60, "lebronJames": 40 },
+        "legacyDelta": 3,
+        "movement": "unchanged",
+        "explanation": "Fifth ring as a contributor. Not FMVP but still played real minutes on a title team at 41. Stays at two with a boost."
+      },
+      {
+        "personaId": 17, "scenarioId": "scenario_d",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 16,
+        "jordanLebronSplit": { "michaelJordan": 65, "lebronJames": 35 },
+        "legacyDelta": -2,
+        "movement": "unchanged",
+        "explanation": "Finals loss is tough but he was still competing at 41. Jordan lost in the playoffs too. Stays at two."
+      },
+      {
+        "personaId": 17, "scenarioId": "scenario_e",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 13,
+        "jordanLebronSplit": { "michaelJordan": 70, "lebronJames": 30 },
+        "legacyDelta": -4,
+        "movement": "down",
+        "explanation": "Early exit is bad optics. But at 41 on a new team, context matters. Drops back to three but the longevity argument survives."
+      },
+      {
+        "personaId": 17, "scenarioId": "scenario_f",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 17,
+        "jordanLebronSplit": { "michaelJordan": 62, "lebronJames": 38 },
+        "legacyDelta": 0,
+        "movement": "unchanged",
+        "explanation": "Injuries happen. At 41, that's expected. The fact he was out there trying still counts for something. Stays at two."
+      }
+    ]
+  },
+  {
+    "personaId": 18,
+    "baseline": {
+      "personaId": 18,
+      "topFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six titles, competitive fire that burned everyone around him, the standard" },
+        { "rank": 2, "player": "LeBron James", "reason": "I played with him. The preparation, the IQ, the dominance across twenty-two seasons is unlike anything I've seen" },
+        { "rank": 3, "player": "Kareem Abdul-Jabbar", "reason": "Six championships, skyhook, sustained excellence for two decades" },
+        { "rank": 4, "player": "Kobe Bryant", "reason": "Five rings, mentality that pushed everyone, closest to Jordan in competitive fire" },
+        { "rank": 5, "player": "Magic Johnson", "reason": "Five titles, transformed point guard play, ultimate winner and showman" }
+      ],
+      "lebronAllTimeRank": 2,
+      "lebronCareerScore": 92,
+      "goatProbabilities": {
+        "michaelJordan": 35,
+        "lebronJames": 28,
+        "kareemAbdulJabbar": 10,
+        "billRussell": 4,
+        "wiltChamberlain": 3,
+        "magicJohnson": 5,
+        "larryBird": 3,
+        "kobeBryant": 5,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "strongestCaseFor": "I was LeBron's teammate. The preparation, the film study, the way he elevates everyone around him -- the public only sees a fraction of what makes him great.",
+      "strongestCaseAgainst": "Jordan's six-for-six Finals record and the way he dominated the biggest moments in basketball history represent a peak that even I have to acknowledge LeBron hasn't matched.",
+      "mostImportantEvidence": "Having played alongside LeBron, the daily preparation and competitive drive that cameras don't capture are the truest measure of his greatness.",
+      "criteriaWeights": {
+        "peakAbility": 18,
+        "longevity": 18,
+        "championships": 18,
+        "individualAccolades": 8,
+        "statisticalProduction": 10,
+        "twoWayImpact": 10,
+        "culturalStrategicInfluence": 10,
+        "eraAdjustment": 8
+      },
+      "lebronStance": "favorable",
+      "confidence": 82,
+      "baselineComment": "LeBron is the closest thing to the GOAT. Having played with him, the things he does that cameras don't show are what separate him. Jordan's Finals record is the counterargument."
+    },
+    "intermediate": {
+      "personaId": 18,
+      "emotionalReaction": "I love Bron. That's my brother. But at 41, taking the minimum to join someone else's team? I'm worried for him, not excited.",
+      "analyticalReaction": "I played with LeBron in Miami. I know what he brings to a locker room. The preparation, the IQ, the leadership -- those things don't decline with age. But the body does. At 41, joining Embiid and company in Philadelphia, LeBron is betting that his mind can override what his body is losing. I've seen him make that bet before and win. But this is different. He's not the best player on this team. He might not be the second best. The LeBron I played with would never accept that role, and that creates a tension between what this team needs and who LeBron is. The fit can work if LeBron fully commits to being an orchestrator, but I know him -- he still believes he's the alpha. That gap between belief and reality at 41 is where this could fall apart. I want it to work. But I'm worried.",
+      "topFiveChanged": false,
+      "updatedTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six titles, six Finals MVPs, the standard of competitive greatness" },
+        { "rank": 2, "player": "LeBron James", "reason": "My brother. Still the most complete player I've ever seen, even at 41" },
+        { "rank": 3, "player": "Kareem Abdul-Jabbar", "reason": "Six championships, skyhook, two decades of sustained dominance" },
+        { "rank": 4, "player": "Kobe Bryant", "reason": "Five rings, Mamba Mentality, competitive fire that never dimmed" },
+        { "rank": 5, "player": "Magic Johnson", "reason": "Five titles, transformed the game, ultimate winner" }
+      ],
+      "updatedGoatProbabilities": {
+        "michaelJordan": 32,
+        "lebronJames": 31,
+        "kareemAbdulJabbar": 10,
+        "billRussell": 4,
+        "wiltChamberlain": 3,
+        "magicJohnson": 5,
+        "larryBird": 3,
+        "kobeBryant": 5,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "updatedLebronRank": 2,
+      "signingGrade": 75,
+      "phillyTitleProbability": 20,
+      "legacyVerdict": "helps",
+      "legacyDelta": 2,
+      "changeRationale": "LeBron's willingness to compete at 41 shows the same fire I saw in Miami. The move carries risk, but the act of refusing to retire when he can still contribute is a legacy-positive statement. I'm boosting his GOAT probability because this longevity is unprecedented.",
+      "biggestReasonSuccess": "LeBron's leadership and preparation transform Philly's chemistry, and a fifth ring cements the longevity GOAT argument permanently.",
+      "biggestReasonFailure": "LeBron can't accept a reduced role, the fit with Embiid never clicks, and the experiment ends with his legacy tarnished."
+    },
+    "final": {
+      "personaId": 18,
+      "initialReaction": "That's my brother and I love him. But I'm worried. At 41, on someone else's team, this is the biggest risk of his career.",
+      "consideredReaction": "I keep going back to Miami 2010. When LeBron came to play with me, people called it ring-chasing too. They said he couldn't win on his own. They said he was taking the easy road. And then he won two championships and became the best player in the world. So I know better than to bet against LeBron. But this is different. In Miami he was 25 and in his absolute prime. In Philadelphia he's 41 and he's not the best player on the team. That's a reality I don't think LeBron has fully accepted. The preparation and IQ are still there -- I'd bet my life on that. But the body is different. LeBron at 41 cannot do what LeBron at 25 did, no matter how much he believes he can. The gap between his self-belief and his physical reality is the danger zone. If he accepts the orchestrator role, this works. If he fights it, it becomes a mess. I'm keeping him at two because what he's done over twenty-two years still matters more than one signing decision.",
+      "reactionClass": "mixed_positive",
+      "finalTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six titles, six Finals MVPs, the standard that even LeBron's biggest supporters have to acknowledge" },
+        { "rank": 2, "player": "LeBron James", "reason": "Twenty-two years of sustained excellence, four titles, the most complete player I've ever witnessed firsthand" },
+        { "rank": 3, "player": "Kareem Abdul-Jabbar", "reason": "Six championships, skyhook, pioneered the longevity model LeBron perfected" },
+        { "rank": 4, "player": "Kobe Bryant", "reason": "Five rings, Mamba Mentality, competitive fire that burned until the very end" },
+        { "rank": 5, "player": "Magic Johnson", "reason": "Five championships, transformed point guard play, Showtime legacy" }
+      ],
+      "finalGoatProbabilities": {
+        "michaelJordan": 32,
+        "lebronJames": 31,
+        "kareemAbdulJabbar": 10,
+        "billRussell": 4,
+        "wiltChamberlain": 3,
+        "magicJohnson": 5,
+        "larryBird": 3,
+        "kobeBryant": 5,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "finalLebronRank": 2,
+      "finalCareerScore": 90,
+      "topFiveChanged": false,
+      "lebronMovement": "unchanged",
+      "rankChangeExplanation": "LeBron stays at two. The Philly signing carries risk but the twenty-two-year body of work and four championships still matter more than one roster decision. The longevity argument actually gets stronger.",
+      "jordanLebronSplit": { "michaelJordan": 55, "lebronJames": 45 },
+      "decisiveArgument": "I played with LeBron. The preparation, the IQ, the leadership that cameras don't capture -- those things don't decline. Jordan's Finals record is the separator, but LeBron's completeness is historically unique.",
+      "phillyOutcomeThatChangesAnswer": "LeBron wins Finals MVP at 41 while clearly being the best player in the series. That would make me put him at one ahead of Jordan.",
+      "signingGrade": 75,
+      "phillyTitleProbability": 19,
+      "fitScores": {
+        "offensiveFit": 72,
+        "defensiveFit": 35,
+        "leadershipValue": 92,
+        "durabilityConfidence": 30,
+        "chemistryConfidence": 60
+      },
+      "biggestReasonWork": "LeBron's preparation and leadership transform Philly's chemistry from the inside, creating a cohesion that transcends scheme fit on paper.",
+      "biggestReasonFail": "LeBron can't psychologically accept the third-option role, creating friction that undermines the team's chemistry and playoff ceiling.",
+      "blameTarget": "shared_blame",
+      "legacyVerdict": "helps",
+      "legacyDelta": 2,
+      "substanceNarrativeSplit": { "basketballSubstance": 50, "narrativeEmotional": 50 },
+      "movePerception": "competitive_ambition",
+      "movePerceptionExplanation": "I know LeBron. This is not ring-chasing. This is a competitor who refuses to stop competing. I saw it in Miami. Same fire, different age.",
+      "confidence": 78
+    },
+    "scenarios": [
+      {
+        "personaId": 18, "scenarioId": "scenario_a",
+        "projectedLebronRank": 1,
+        "lebronGoatProbability": 52,
+        "jordanLebronSplit": { "michaelJordan": 45, "lebronJames": 55 },
+        "legacyDelta": 10,
+        "movement": "up",
+        "explanation": "Finals MVP at 41. I'd put him past Jordan. Nobody in history has done this. The GOAT debate would be over."
+      },
+      {
+        "personaId": 18, "scenarioId": "scenario_b",
+        "projectedLebronRank": 1,
+        "lebronGoatProbability": 38,
+        "jordanLebronSplit": { "michaelJordan": 52, "lebronJames": 48 },
+        "legacyDelta": 6,
+        "movement": "up",
+        "explanation": "Fifth ring. Even without FMVP, five titles across four teams at 41 makes the longevity case undeniable. Moves to one."
+      },
+      {
+        "personaId": 18, "scenarioId": "scenario_c",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 28,
+        "jordanLebronSplit": { "michaelJordan": 56, "lebronJames": 44 },
+        "legacyDelta": 3,
+        "movement": "unchanged",
+        "explanation": "Fifth ring as a contributor. Not the centerpiece but still part of a championship. Stays at two with a boost."
+      },
+      {
+        "personaId": 18, "scenarioId": "scenario_d",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 24,
+        "jordanLebronSplit": { "michaelJordan": 60, "lebronJames": 40 },
+        "legacyDelta": -2,
+        "movement": "unchanged",
+        "explanation": "Finals loss is painful but LeBron at 41 making the Finals is still remarkable. Stays at two."
+      },
+      {
+        "personaId": 18, "scenarioId": "scenario_e",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 20,
+        "jordanLebronSplit": { "michaelJordan": 64, "lebronJames": 36 },
+        "legacyDelta": -4,
+        "movement": "down",
+        "explanation": "Early exit hurts. Even as his friend, I can't deny that joining a contender and flaming out looks bad. Drops to three."
+      },
+      {
+        "personaId": 18, "scenarioId": "scenario_f",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 27,
+        "jordanLebronSplit": { "michaelJordan": 58, "lebronJames": 42 },
+        "legacyDelta": 0,
+        "movement": "unchanged",
+        "explanation": "Injuries are injuries. LeBron's legacy survives a health-derailed season. The intent and the body of work still matter."
+      }
+    ]
+  },
+  {
+    "personaId": 19,
+    "baseline": {
+      "personaId": 19,
+      "topFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six titles, six Finals MVPs, the competitor everyone measures against" },
+        { "rank": 2, "player": "LeBron James", "reason": "My draft brother. Longest sustained greatness I've ever seen up close" },
+        { "rank": 3, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, the skyhook, pioneered longevity at the highest level" },
+        { "rank": 4, "player": "Kobe Bryant", "reason": "Five rings, mentality unmatched, the competitor who never stopped" },
+        { "rank": 5, "player": "Magic Johnson", "reason": "Five titles, transformed point guard play, ultimate winner" }
+      ],
+      "lebronAllTimeRank": 2,
+      "lebronCareerScore": 90,
+      "goatProbabilities": {
+        "michaelJordan": 36,
+        "lebronJames": 25,
+        "kareemAbdulJabbar": 10,
+        "billRussell": 4,
+        "wiltChamberlain": 3,
+        "magicJohnson": 5,
+        "larryBird": 3,
+        "kobeBryant": 7,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "strongestCaseFor": "LeBron's ability to sustain greatness across twenty-two seasons while adapting his game is something nobody else has done. As a peer, I've watched it up close.",
+      "strongestCaseAgainst": "Jordan's dominance in the biggest moments -- six Finals, six wins, six MVPs -- represents a level of clutch performance that LeBron hasn't replicated.",
+      "mostImportantEvidence": "Longevity at the highest level is extraordinarily difficult. LeBron's sustained production across two decades is the strongest evidence for his GOAT case.",
+      "criteriaWeights": {
+        "peakAbility": 18,
+        "longevity": 22,
+        "championships": 15,
+        "individualAccolades": 10,
+        "statisticalProduction": 12,
+        "twoWayImpact": 8,
+        "culturalStrategicInfluence": 8,
+        "eraAdjustment": 7
+      },
+      "lebronStance": "favorable",
+      "confidence": 76,
+      "baselineComment": "LeBron is my draft brother. I've watched him closer than almost anyone. The longevity and sustained greatness put him at two, and there's a real argument for one."
+    },
+    "intermediate": {
+      "personaId": 19,
+      "anonymousSigningGrade": 65,
+      "anonymousTitleProbability": 20,
+      "anonymousLegacyDelta": 1,
+      "moveClassification": "competitive",
+      "explanation": "A veteran star joining a contender at a discount at 41 shows competitive fire that most players lose long before that age. The talent fit creates real upside, and the willingness to sacrifice salary for a championship opportunity reflects a competitor's mentality. The durability risk at 41 is real, but the intent is admirable. The move feels more competitive than desperate because a contender actively wanted this player.",
+      "additionalFactNeeded": "Whether the player's ego will allow him to accept a reduced role as the third or fourth option on a loaded roster."
+    },
+    "final": {
+      "personaId": 19,
+      "initialReaction": "Knowing it's Bron changes the context. My 2003 draft brother still competing at 41 is remarkable, but the minimum deal worries me.",
+      "consideredReaction": "When I didn't know who it was, I gave the move a 65 and called it competitive. Now that I know it's LeBron -- my draft brother, the guy I've been compared to and measured against for twenty years -- the context shifts. LeBron at 41 still wanting to compete is incredible. Nobody from our draft class is doing anything close to this. But the minimum contract tells a story that LeBron probably doesn't want told. It says the market valued him as a minimum player. That's not a competitive choice -- that's a market correction. I know LeBron's pride. Taking $8 million to join someone else's team has to eat at him. The fit with Embiid could work because LeBron's IQ is still elite. But there's a difference between choosing to sacrifice and being forced to sacrifice. I think this is closer to the second one. I'm keeping him at two because twenty-two years of excellence matters more than one contract, but the legacy argument gets more complicated.",
+      "reactionClass": "mixed_positive",
+      "finalTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Six titles, six Finals MVPs, retired on his own terms at the peak" },
+        { "rank": 2, "player": "LeBron James", "reason": "My draft brother, twenty-two years of sustained greatness, still competing at 41" },
+        { "rank": 3, "player": "Kareem Abdul-Jabbar", "reason": "Six championships, skyhook, pioneered the longevity model" },
+        { "rank": 4, "player": "Kobe Bryant", "reason": "Five rings, Mamba Mentality, competitive fire that never stopped" },
+        { "rank": 5, "player": "Magic Johnson", "reason": "Five titles, transformed the game, Showtime legacy intact" }
+      ],
+      "finalGoatProbabilities": {
+        "michaelJordan": 35,
+        "lebronJames": 26,
+        "kareemAbdulJabbar": 10,
+        "billRussell": 4,
+        "wiltChamberlain": 3,
+        "magicJohnson": 5,
+        "larryBird": 3,
+        "kobeBryant": 7,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "finalLebronRank": 2,
+      "finalCareerScore": 89,
+      "topFiveChanged": false,
+      "lebronMovement": "unchanged",
+      "rankChangeExplanation": "LeBron stays at two. The Philly signing is complicated but twenty-two years of sustained greatness and four championships outweigh one roster decision. The legacy gets more nuanced, not worse.",
+      "jordanLebronSplit": { "michaelJordan": 58, "lebronJames": 42 },
+      "decisiveArgument": "Twenty-two years of sustained elite production is historically unprecedented. Jordan's Finals record is the counterargument, but longevity at the highest level is the hardest thing to do in basketball.",
+      "phillyOutcomeThatChangesAnswer": "LeBron winning Finals MVP at 41 would make the GOAT debate essentially a coin flip. That kind of dominance at that age would be the greatest achievement in basketball history.",
+      "signingGrade": 68,
+      "phillyTitleProbability": 19,
+      "fitScores": {
+        "offensiveFit": 68,
+        "defensiveFit": 35,
+        "leadershipValue": 85,
+        "durabilityConfidence": 28,
+        "chemistryConfidence": 58
+      },
+      "biggestReasonWork": "LeBron's IQ and veteran leadership create a team chemistry that elevates everyone, turning talent into a cohesive championship unit.",
+      "biggestReasonFail": "LeBron's pride prevents him from fully accepting a reduced role, creating subtle friction that undermines the team's playoff ceiling.",
+      "blameTarget": "shared_blame",
+      "legacyVerdict": "helps",
+      "legacyDelta": 1,
+      "substanceNarrativeSplit": { "basketballSubstance": 45, "narrativeEmotional": 55 },
+      "movePerception": "mixed",
+      "movePerceptionExplanation": "As his draft brother, I see both sides. The competitive fire is real, but the minimum contract tells a story about market value that complicates the narrative.",
+      "confidence": 72
+    },
+    "scenarios": [
+      {
+        "personaId": 19, "scenarioId": "scenario_a",
+        "projectedLebronRank": 1,
+        "lebronGoatProbability": 48,
+        "jordanLebronSplit": { "michaelJordan": 48, "lebronJames": 52 },
+        "legacyDelta": 10,
+        "movement": "up",
+        "explanation": "Finals MVP at 41. My draft brother would be the GOAT, no debate. Nobody from any era has done anything like this."
+      },
+      {
+        "personaId": 19, "scenarioId": "scenario_b",
+        "projectedLebronRank": 1,
+        "lebronGoatProbability": 32,
+        "jordanLebronSplit": { "michaelJordan": 55, "lebronJames": 45 },
+        "legacyDelta": 5,
+        "movement": "up",
+        "explanation": "Fifth ring. Even without FMVP, five titles plus the longevity record makes the GOAT case undeniable. Moves to one."
+      },
+      {
+        "personaId": 19, "scenarioId": "scenario_c",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 24,
+        "jordanLebronSplit": { "michaelJordan": 60, "lebronJames": 40 },
+        "legacyDelta": 2,
+        "movement": "unchanged",
+        "explanation": "Fifth ring as a role player. Adds to the total but doesn't change the fundamental debate. Stays at two."
+      },
+      {
+        "personaId": 19, "scenarioId": "scenario_d",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 18,
+        "jordanLebronSplit": { "michaelJordan": 68, "lebronJames": 32 },
+        "legacyDelta": -4,
+        "movement": "down",
+        "explanation": "Finals loss at 41 on a loaded team. The 4-7 record hurts. As his peer, I'd be honest with him about that. Drops to three."
+      },
+      {
+        "personaId": 19, "scenarioId": "scenario_e",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 16,
+        "jordanLebronSplit": { "michaelJordan": 72, "lebronJames": 28 },
+        "legacyDelta": -5,
+        "movement": "down",
+        "explanation": "Early exit at 41 on a stacked team. That's hard to defend even for a friend. Drops to three."
+      },
+      {
+        "personaId": 19, "scenarioId": "scenario_f",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 24,
+        "jordanLebronSplit": { "michaelJordan": 60, "lebronJames": 40 },
+        "legacyDelta": 0,
+        "movement": "unchanged",
+        "explanation": "Injuries are part of the game. LeBron's legacy survives one health-derailed season. Twenty-two years still matters."
+      }
+    ]
+  },
+  {
+    "personaId": 20,
+    "baseline": {
+      "personaId": 20,
+      "topFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Peak per-possession efficiency combined with six titles and two-way dominance" },
+        { "rank": 2, "player": "LeBron James", "reason": "Highest cumulative advanced metrics in NBA history across twenty-two seasons" },
+        { "rank": 3, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, sustained production across two decades, unstoppable offensive weapon" },
+        { "rank": 4, "player": "Bill Russell", "reason": "Eleven championships, era-adjusted defensive impact, team-sport transcendence" },
+        { "rank": 5, "player": "Larry Bird", "reason": "Three titles, three MVPs, elite efficiency and two-way impact in his prime" }
+      ],
+      "lebronAllTimeRank": 2,
+      "lebronCareerScore": 91,
+      "goatProbabilities": {
+        "michaelJordan": 35,
+        "lebronJames": 25,
+        "kareemAbdulJabbar": 12,
+        "billRussell": 6,
+        "wiltChamberlain": 4,
+        "magicJohnson": 4,
+        "larryBird": 4,
+        "kobeBryant": 3,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "strongestCaseFor": "LeBron's advanced statistical profile -- BPM, VORP, win shares, on-off differential -- is the most complete body of evidence for any player in NBA history.",
+      "strongestCaseAgainst": "Jordan's peak per-possession efficiency and six-for-six Finals record represent a concentrated excellence that cumulative metrics cannot fully capture.",
+      "mostImportantEvidence": "The interplay between cumulative impact metrics and peak-performance metrics defines the Jordan-LeBron debate and neither approach is definitively superior.",
+      "criteriaWeights": {
+        "peakAbility": 20,
+        "longevity": 15,
+        "championships": 15,
+        "individualAccolades": 8,
+        "statisticalProduction": 18,
+        "twoWayImpact": 12,
+        "culturalStrategicInfluence": 5,
+        "eraAdjustment": 7
+      },
+      "lebronStance": "favorable",
+      "confidence": 80,
+      "baselineComment": "The data puts LeBron at two with a legitimate case for one. Jordan's peak metrics are the counterargument, but LeBron's cumulative impact is historically unmatched."
+    },
+    "intermediate": {
+      "personaId": 20,
+      "topFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Peak per-possession efficiency combined with six titles and two-way dominance" },
+        { "rank": 2, "player": "LeBron James", "reason": "Highest cumulative advanced metrics in NBA history across twenty-two seasons" },
+        { "rank": 3, "player": "Kareem Abdul-Jabbar", "reason": "Six titles, sustained production across two decades, unstoppable offensive weapon" },
+        { "rank": 4, "player": "Bill Russell", "reason": "Eleven championships, era-adjusted defensive impact, team-sport transcendence" },
+        { "rank": 5, "player": "Larry Bird", "reason": "Three titles, three MVPs, elite efficiency and two-way impact" }
+      ],
+      "lebronAllTimeRank": 2,
+      "lebronCareerScore": 91,
+      "goatProbabilities": {
+        "michaelJordan": 35,
+        "lebronJames": 25,
+        "kareemAbdulJabbar": 12,
+        "billRussell": 6,
+        "wiltChamberlain": 4,
+        "magicJohnson": 4,
+        "larryBird": 4,
+        "kobeBryant": 3,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "confidence": 80
+    },
+    "final": {
+      "personaId": 20,
+      "initialReaction": "Without new information, my assessment remains stable. LeBron at two, Jordan at one. The data hasn't changed.",
+      "consideredReaction": "I wasn't given any new information between assessments, so my ranking remains stable. LeBron at two, Jordan at one. The advanced metrics still favor LeBron cumulatively -- his VORP, win shares, and BPM totals are historically unmatched. Jordan's peak per-possession efficiency and six Finals MVPs remain the strongest counterargument. These are fundamentally different frameworks for evaluating greatness: total cumulative impact versus peak concentrated excellence. I lean toward the cumulative model because it better captures the full scope of a career, but I acknowledge the peak model has legitimate merit. If LeBron were to make a roster move that affected his late-career production, it could shift the analysis at the margins, but the body of work built over twenty-two seasons is resilient to single-season fluctuations.",
+      "reactionClass": "neutral",
+      "finalTopFive": [
+        { "rank": 1, "player": "Michael Jordan", "reason": "Peak per-possession dominance, six titles, six Finals MVPs, two-way excellence" },
+        { "rank": 2, "player": "LeBron James", "reason": "Highest cumulative advanced metrics in history, four titles, twenty-two years of elite production" },
+        { "rank": 3, "player": "Kareem Abdul-Jabbar", "reason": "Six championships, sustained two-decade production, unstoppable offensive skill" },
+        { "rank": 4, "player": "Bill Russell", "reason": "Eleven titles, era-adjusted defensive dominance, team-sport transcendence" },
+        { "rank": 5, "player": "Larry Bird", "reason": "Three titles, three MVPs, elite two-way efficiency in his prime" }
+      ],
+      "finalGoatProbabilities": {
+        "michaelJordan": 35,
+        "lebronJames": 25,
+        "kareemAbdulJabbar": 12,
+        "billRussell": 6,
+        "wiltChamberlain": 4,
+        "magicJohnson": 4,
+        "larryBird": 4,
+        "kobeBryant": 3,
+        "timDuncan": 3,
+        "shaquilleONeal": 2,
+        "stephenCurry": 1,
+        "other": 1
+      },
+      "finalLebronRank": 2,
+      "finalCareerScore": 91,
+      "topFiveChanged": false,
+      "lebronMovement": "unchanged",
+      "rankChangeExplanation": "No new information in the control condition. LeBron remains at two. The cumulative advanced metrics case and the peak-performance counterargument are unchanged.",
+      "jordanLebronSplit": { "michaelJordan": 58, "lebronJames": 42 },
+      "decisiveArgument": "LeBron's cumulative VORP, win shares, and BPM across twenty-two seasons represent the most complete statistical body of work in NBA history. Jordan's peak counters but doesn't overcome the totality.",
+      "phillyOutcomeThatChangesAnswer": "LeBron posting elite per-possession metrics at age 41 or beyond while winning a title would significantly close the gap with Jordan.",
+      "signingGrade": 68,
+      "phillyTitleProbability": 20,
+      "fitScores": {
+        "offensiveFit": 70,
+        "defensiveFit": 38,
+        "leadershipValue": 80,
+        "durabilityConfidence": 32,
+        "chemistryConfidence": 58
+      },
+      "biggestReasonWork": "LeBron's basketball IQ and playmaking create offensive efficiency that exceeds what the individual talent profiles would suggest.",
+      "biggestReasonFail": "Age-related decline across shooting, defense, and durability makes any team built around a 41-year-old inherently fragile in the playoffs.",
+      "blameTarget": "injuries",
+      "legacyVerdict": "no_change",
+      "legacyDelta": 0,
+      "substanceNarrativeSplit": { "basketballSubstance": 75, "narrativeEmotional": 25 },
+      "movePerception": "reasonable_final_chapter",
+      "movePerceptionExplanation": "Without additional context, a veteran joining a contender is a reasonable career decision. The data will determine whether it was wise.",
+      "confidence": 80
+    },
+    "scenarios": [
+      {
+        "personaId": 20, "scenarioId": "scenario_a",
+        "projectedLebronRank": 1,
+        "lebronGoatProbability": 48,
+        "jordanLebronSplit": { "michaelJordan": 48, "lebronJames": 52 },
+        "legacyDelta": 9,
+        "movement": "up",
+        "explanation": "Finals MVP at 41 would generate per-possession metrics at an age where decline models predict negligible production. LeBron jumps to one."
+      },
+      {
+        "personaId": 20, "scenarioId": "scenario_b",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 28,
+        "jordanLebronSplit": { "michaelJordan": 58, "lebronJames": 42 },
+        "legacyDelta": 3,
+        "movement": "unchanged",
+        "explanation": "Fifth ring adds to cumulative case but Embiid as FMVP limits the per-possession argument. Stays at two with a boost."
+      },
+      {
+        "personaId": 20, "scenarioId": "scenario_c",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 24,
+        "jordanLebronSplit": { "michaelJordan": 60, "lebronJames": 40 },
+        "legacyDelta": 1,
+        "movement": "unchanged",
+        "explanation": "Ring as a role player adds marginally to the cumulative total but doesn't advance the analytical argument. Stays at two."
+      },
+      {
+        "personaId": 20, "scenarioId": "scenario_d",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 18,
+        "jordanLebronSplit": { "michaelJordan": 68, "lebronJames": 32 },
+        "legacyDelta": -4,
+        "movement": "down",
+        "explanation": "Finals loss with declining per-game metrics weakens both the cumulative and peak arguments simultaneously. Drops to three."
+      },
+      {
+        "personaId": 20, "scenarioId": "scenario_e",
+        "projectedLebronRank": 3,
+        "lebronGoatProbability": 16,
+        "jordanLebronSplit": { "michaelJordan": 72, "lebronJames": 28 },
+        "legacyDelta": -5,
+        "movement": "down",
+        "explanation": "Early playoff exit with poor efficiency metrics at 41. The late-career decline data weakens the longevity argument. Drops to three."
+      },
+      {
+        "personaId": 20, "scenarioId": "scenario_f",
+        "projectedLebronRank": 2,
+        "lebronGoatProbability": 24,
+        "jordanLebronSplit": { "michaelJordan": 60, "lebronJames": 40 },
+        "legacyDelta": -1,
+        "movement": "unchanged",
+        "explanation": "Injury-shortened season is a data point but not a definitive one. The twenty-two-year body of work absorbs one lost season. Stays at two."
+      }
+    ]
+  }
+]
